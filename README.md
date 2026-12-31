@@ -39,3 +39,8 @@ flowchart LR
 ## Status
 
 This public preview is explanatory, not an MCP server or a production release. The private implementation is being validated. No credentials, host bindings, model files or checkpoint links are included. Adapter availability is not guaranteed by the diagram.
+
+
+## Live topology
+
+[Open the interactive MCP topology](https://savladrian.github.io/artes-noesis-mcp-architecture-preview/) · Search, zoom, pan and inspect neighboring nodes.
