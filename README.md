@@ -17,90 +17,82 @@ flowchart LR
     D0 -->|WORKS_ON| P0
   end
   N -->|DELEGATES_TO| D0
-  class D0 agent;
-  class P0 project;
   subgraph B1["Spinekraft · project scope"]
     D1["Spinekraft Designer"]
     P1["Spinekraft"]
     D1 -->|WORKS_ON| P1
   end
   N -->|DELEGATES_TO| D1
-  class D1 agent;
-  class P1 project;
   subgraph B2["Tornveil · project scope"]
     D2["Tornveil Designer"]
     P2["Tornveil"]
     D2 -->|WORKS_ON| P2
   end
   N -->|DELEGATES_TO| D2
-  class D2 agent;
-  class P2 project;
   subgraph B3["NMITY · project scope"]
     D3["NMITY Designer"]
     P3["NMITY"]
     D3 -->|WORKS_ON| P3
   end
   N -->|DELEGATES_TO| D3
-  class D3 agent;
-  class P3 project;
   subgraph B4["Helicomnium · project scope"]
     D4["Helicomnium Designer"]
     P4["Helicomnium"]
     D4 -->|WORKS_ON| P4
   end
   N -->|DELEGATES_TO| D4
-  class D4 agent;
-  class P4 project;
   subgraph B5["Holokrom · project scope"]
     D5["Holokrom Designer"]
     P5["Holokrom"]
     D5 -->|WORKS_ON| P5
   end
   N -->|DELEGATES_TO| D5
-  class D5 agent;
-  class P5 project;
   subgraph B6["Kranialux · project scope"]
     D6["Kranialux Designer"]
     P6["Kranialux"]
     D6 -->|WORKS_ON| P6
   end
   N -->|DELEGATES_TO| D6
-  class D6 agent;
-  class P6 project;
   subgraph B7["ALTAPARTE · project scope"]
     D7["ALTAPARTE Designer"]
     P7["ALTAPARTE"]
     D7 -->|WORKS_ON| P7
   end
   N -->|DELEGATES_TO| D7
-  class D7 agent;
-  class P7 project;
-  classDef hub fill:#ffffff,stroke:#66788a,color:#10202b,stroke-width:2px;
-  classDef agent fill:#00ccff,stroke:#007ca0,color:#10202b;
-  classDef project fill:#b477f2,stroke:#7740ae,color:#151020;
-  classDef capability fill:#46b86a,stroke:#227741,color:#102317;
-  classDef department fill:#6c9bec,stroke:#365fa6,color:#101b30;
-  classDef tool fill:#00fecc,stroke:#007e67,color:#102520;
-  classDef process fill:#c18a52,stroke:#81572d,color:#21170c;
-  classDef result fill:#beb08e,stroke:#776544,color:#211a0e;
-  classDef system fill:#66869a,stroke:#405d70,color:#ffffff;
   class N hub;
-  linkStyle 0 stroke:#beb08e,stroke-width:2px;
-  linkStyle 1 stroke:#00ccff,stroke-width:2px;
-  linkStyle 2 stroke:#beb08e,stroke-width:2px;
-  linkStyle 3 stroke:#00ccff,stroke-width:2px;
-  linkStyle 4 stroke:#beb08e,stroke-width:2px;
-  linkStyle 5 stroke:#00ccff,stroke-width:2px;
-  linkStyle 6 stroke:#beb08e,stroke-width:2px;
-  linkStyle 7 stroke:#00ccff,stroke-width:2px;
-  linkStyle 8 stroke:#beb08e,stroke-width:2px;
-  linkStyle 9 stroke:#00ccff,stroke-width:2px;
-  linkStyle 10 stroke:#beb08e,stroke-width:2px;
-  linkStyle 11 stroke:#00ccff,stroke-width:2px;
-  linkStyle 12 stroke:#beb08e,stroke-width:2px;
-  linkStyle 13 stroke:#00ccff,stroke-width:2px;
-  linkStyle 14 stroke:#beb08e,stroke-width:2px;
-  linkStyle 15 stroke:#00ccff,stroke-width:2px;
+  classDef p0 fill:#151515,stroke:#FF2666,color:#FF2666,stroke-width:2px;
+  class D0,P0 p0;
+  classDef p1 fill:#151515,stroke:#00FECC,color:#00FECC,stroke-width:2px;
+  class D1,P1 p1;
+  classDef p2 fill:#151515,stroke:#C1FF29,color:#C1FF29,stroke-width:2px;
+  class D2,P2 p2;
+  classDef p3 fill:#151515,stroke:#FFCB47,color:#FFCB47,stroke-width:2px;
+  class D3,P3 p3;
+  classDef p4 fill:#151515,stroke:#B477F2,color:#B477F2,stroke-width:2px;
+  class D4,P4 p4;
+  classDef p5 fill:#151515,stroke:#00CCFF,color:#00CCFF,stroke-width:2px;
+  class D5,P5 p5;
+  classDef p6 fill:#151515,stroke:#FF6A00,color:#FF6A00,stroke-width:2px;
+  class D6,P6 p6;
+  classDef p7 fill:#151515,stroke:#FF00A8,color:#FF00A8,stroke-width:2px;
+  class D7,P7 p7;
+  classDef hub fill:#151515,stroke:#FFFFFF,color:#FFFFFF,stroke-width:2px;
+  linkStyle 0 stroke:#FF2666,stroke-width:2px;
+  linkStyle 1 stroke:#FF2666,stroke-width:2px;
+  linkStyle 2 stroke:#00FECC,stroke-width:2px;
+  linkStyle 3 stroke:#00FECC,stroke-width:2px;
+  linkStyle 4 stroke:#C1FF29,stroke-width:2px;
+  linkStyle 5 stroke:#C1FF29,stroke-width:2px;
+  linkStyle 6 stroke:#FFCB47,stroke-width:2px;
+  linkStyle 7 stroke:#FFCB47,stroke-width:2px;
+  linkStyle 8 stroke:#B477F2,stroke-width:2px;
+  linkStyle 9 stroke:#B477F2,stroke-width:2px;
+  linkStyle 10 stroke:#00CCFF,stroke-width:2px;
+  linkStyle 11 stroke:#00CCFF,stroke-width:2px;
+  linkStyle 12 stroke:#FF6A00,stroke-width:2px;
+  linkStyle 13 stroke:#FF6A00,stroke-width:2px;
+  linkStyle 14 stroke:#FF00A8,stroke-width:2px;
+  linkStyle 15 stroke:#FF00A8,stroke-width:2px;
 ```
 
 [Open the interactive topology](https://savladrian.github.io/artes-noesis-mcp-architecture-preview/) · [Static overview](architecture.svg)
@@ -156,24 +148,21 @@ flowchart TB
   class P project;
   class C department;
   class K capability;
-  classDef hub fill:#ffffff,stroke:#66788a,color:#10202b,stroke-width:2px;
-  classDef agent fill:#00ccff,stroke:#007ca0,color:#10202b;
-  classDef project fill:#b477f2,stroke:#7740ae,color:#151020;
-  classDef capability fill:#46b86a,stroke:#227741,color:#102317;
-  classDef department fill:#6c9bec,stroke:#365fa6,color:#101b30;
-  classDef tool fill:#00fecc,stroke:#007e67,color:#102520;
-  classDef process fill:#c18a52,stroke:#81572d,color:#21170c;
-  classDef result fill:#beb08e,stroke:#776544,color:#211a0e;
-  classDef system fill:#66869a,stroke:#405d70,color:#ffffff;
   class N hub;
-  style Context fill:#201c2b,stroke:#b477f2,color:#f3e8ff
-  style Coordination fill:#142630,stroke:#00ccff,color:#e5faff
-  style Outputs fill:#29271e,stroke:#beb08e,color:#fff5da
-  linkStyle 0 stroke:#00ccff,stroke-width:2px;
-  linkStyle 1 stroke:#b477f2,stroke-width:2px;
-  linkStyle 2 stroke:#beb08e,stroke-width:2px;
-  linkStyle 3 stroke:#6c9bec,stroke-width:2px;
-  linkStyle 4 stroke:#46b86a,stroke-width:2px;
+  classDef default fill:#151515,stroke:#FF00A8,color:#FF00A8,stroke-width:2px;
+  classDef hub fill:#151515,stroke:#FFFFFF,color:#FFFFFF,stroke-width:2px;
+  classDef agent fill:#151515,stroke:#FF00A8,color:#FF00A8,stroke-width:2px;
+  classDef project fill:#151515,stroke:#FF00A8,color:#FF00A8,stroke-width:2px;
+  classDef capability fill:#151515,stroke:#FF00A8,color:#FF00A8,stroke-width:2px;
+  classDef department fill:#151515,stroke:#FF00A8,color:#FF00A8,stroke-width:2px;
+  classDef tool fill:#151515,stroke:#FF00A8,color:#FF00A8,stroke-width:2px;
+  classDef process fill:#151515,stroke:#FF00A8,color:#FF00A8,stroke-width:2px;
+  classDef result fill:#151515,stroke:#FF00A8,color:#FF00A8,stroke-width:2px;
+  classDef system fill:#151515,stroke:#FF00A8,color:#FF00A8,stroke-width:2px;
+  linkStyle default stroke:#FF00A8,stroke-width:2px;
+  style Coordination fill:#151515,stroke:#555555,color:#A7A7A7;
+  style Context fill:#151515,stroke:#555555,color:#A7A7A7;
+  style Outputs fill:#151515,stroke:#555555,color:#A7A7A7;
 ```
 
 </details>
@@ -203,24 +192,21 @@ flowchart TB
   class P project;
   class C department;
   class K capability;
-  classDef hub fill:#ffffff,stroke:#66788a,color:#10202b,stroke-width:2px;
-  classDef agent fill:#00ccff,stroke:#007ca0,color:#10202b;
-  classDef project fill:#b477f2,stroke:#7740ae,color:#151020;
-  classDef capability fill:#46b86a,stroke:#227741,color:#102317;
-  classDef department fill:#6c9bec,stroke:#365fa6,color:#101b30;
-  classDef tool fill:#00fecc,stroke:#007e67,color:#102520;
-  classDef process fill:#c18a52,stroke:#81572d,color:#21170c;
-  classDef result fill:#beb08e,stroke:#776544,color:#211a0e;
-  classDef system fill:#66869a,stroke:#405d70,color:#ffffff;
   class N hub;
-  style Context fill:#201c2b,stroke:#b477f2,color:#f3e8ff
-  style Coordination fill:#142630,stroke:#00ccff,color:#e5faff
-  style Outputs fill:#29271e,stroke:#beb08e,color:#fff5da
-  linkStyle 0 stroke:#00ccff,stroke-width:2px;
-  linkStyle 1 stroke:#b477f2,stroke-width:2px;
-  linkStyle 2 stroke:#beb08e,stroke-width:2px;
-  linkStyle 3 stroke:#6c9bec,stroke-width:2px;
-  linkStyle 4 stroke:#46b86a,stroke-width:2px;
+  classDef default fill:#151515,stroke:#FF2666,color:#FF2666,stroke-width:2px;
+  classDef hub fill:#151515,stroke:#FFFFFF,color:#FFFFFF,stroke-width:2px;
+  classDef agent fill:#151515,stroke:#FF2666,color:#FF2666,stroke-width:2px;
+  classDef project fill:#151515,stroke:#FF2666,color:#FF2666,stroke-width:2px;
+  classDef capability fill:#151515,stroke:#FF2666,color:#FF2666,stroke-width:2px;
+  classDef department fill:#151515,stroke:#FF2666,color:#FF2666,stroke-width:2px;
+  classDef tool fill:#151515,stroke:#FF2666,color:#FF2666,stroke-width:2px;
+  classDef process fill:#151515,stroke:#FF2666,color:#FF2666,stroke-width:2px;
+  classDef result fill:#151515,stroke:#FF2666,color:#FF2666,stroke-width:2px;
+  classDef system fill:#151515,stroke:#FF2666,color:#FF2666,stroke-width:2px;
+  linkStyle default stroke:#FF2666,stroke-width:2px;
+  style Coordination fill:#151515,stroke:#555555,color:#A7A7A7;
+  style Context fill:#151515,stroke:#555555,color:#A7A7A7;
+  style Outputs fill:#151515,stroke:#555555,color:#A7A7A7;
 ```
 
 </details>
@@ -250,24 +236,21 @@ flowchart TB
   class P project;
   class C department;
   class K capability;
-  classDef hub fill:#ffffff,stroke:#66788a,color:#10202b,stroke-width:2px;
-  classDef agent fill:#00ccff,stroke:#007ca0,color:#10202b;
-  classDef project fill:#b477f2,stroke:#7740ae,color:#151020;
-  classDef capability fill:#46b86a,stroke:#227741,color:#102317;
-  classDef department fill:#6c9bec,stroke:#365fa6,color:#101b30;
-  classDef tool fill:#00fecc,stroke:#007e67,color:#102520;
-  classDef process fill:#c18a52,stroke:#81572d,color:#21170c;
-  classDef result fill:#beb08e,stroke:#776544,color:#211a0e;
-  classDef system fill:#66869a,stroke:#405d70,color:#ffffff;
   class N hub;
-  style Context fill:#201c2b,stroke:#b477f2,color:#f3e8ff
-  style Coordination fill:#142630,stroke:#00ccff,color:#e5faff
-  style Outputs fill:#29271e,stroke:#beb08e,color:#fff5da
-  linkStyle 0 stroke:#00ccff,stroke-width:2px;
-  linkStyle 1 stroke:#b477f2,stroke-width:2px;
-  linkStyle 2 stroke:#beb08e,stroke-width:2px;
-  linkStyle 3 stroke:#6c9bec,stroke-width:2px;
-  linkStyle 4 stroke:#46b86a,stroke-width:2px;
+  classDef default fill:#151515,stroke:#B477F2,color:#B477F2,stroke-width:2px;
+  classDef hub fill:#151515,stroke:#FFFFFF,color:#FFFFFF,stroke-width:2px;
+  classDef agent fill:#151515,stroke:#B477F2,color:#B477F2,stroke-width:2px;
+  classDef project fill:#151515,stroke:#B477F2,color:#B477F2,stroke-width:2px;
+  classDef capability fill:#151515,stroke:#B477F2,color:#B477F2,stroke-width:2px;
+  classDef department fill:#151515,stroke:#B477F2,color:#B477F2,stroke-width:2px;
+  classDef tool fill:#151515,stroke:#B477F2,color:#B477F2,stroke-width:2px;
+  classDef process fill:#151515,stroke:#B477F2,color:#B477F2,stroke-width:2px;
+  classDef result fill:#151515,stroke:#B477F2,color:#B477F2,stroke-width:2px;
+  classDef system fill:#151515,stroke:#B477F2,color:#B477F2,stroke-width:2px;
+  linkStyle default stroke:#B477F2,stroke-width:2px;
+  style Coordination fill:#151515,stroke:#555555,color:#A7A7A7;
+  style Context fill:#151515,stroke:#555555,color:#A7A7A7;
+  style Outputs fill:#151515,stroke:#555555,color:#A7A7A7;
 ```
 
 </details>
@@ -297,24 +280,21 @@ flowchart TB
   class P project;
   class C department;
   class K capability;
-  classDef hub fill:#ffffff,stroke:#66788a,color:#10202b,stroke-width:2px;
-  classDef agent fill:#00ccff,stroke:#007ca0,color:#10202b;
-  classDef project fill:#b477f2,stroke:#7740ae,color:#151020;
-  classDef capability fill:#46b86a,stroke:#227741,color:#102317;
-  classDef department fill:#6c9bec,stroke:#365fa6,color:#101b30;
-  classDef tool fill:#00fecc,stroke:#007e67,color:#102520;
-  classDef process fill:#c18a52,stroke:#81572d,color:#21170c;
-  classDef result fill:#beb08e,stroke:#776544,color:#211a0e;
-  classDef system fill:#66869a,stroke:#405d70,color:#ffffff;
   class N hub;
-  style Context fill:#201c2b,stroke:#b477f2,color:#f3e8ff
-  style Coordination fill:#142630,stroke:#00ccff,color:#e5faff
-  style Outputs fill:#29271e,stroke:#beb08e,color:#fff5da
-  linkStyle 0 stroke:#00ccff,stroke-width:2px;
-  linkStyle 1 stroke:#b477f2,stroke-width:2px;
-  linkStyle 2 stroke:#beb08e,stroke-width:2px;
-  linkStyle 3 stroke:#6c9bec,stroke-width:2px;
-  linkStyle 4 stroke:#46b86a,stroke-width:2px;
+  classDef default fill:#151515,stroke:#00CCFF,color:#00CCFF,stroke-width:2px;
+  classDef hub fill:#151515,stroke:#FFFFFF,color:#FFFFFF,stroke-width:2px;
+  classDef agent fill:#151515,stroke:#00CCFF,color:#00CCFF,stroke-width:2px;
+  classDef project fill:#151515,stroke:#00CCFF,color:#00CCFF,stroke-width:2px;
+  classDef capability fill:#151515,stroke:#00CCFF,color:#00CCFF,stroke-width:2px;
+  classDef department fill:#151515,stroke:#00CCFF,color:#00CCFF,stroke-width:2px;
+  classDef tool fill:#151515,stroke:#00CCFF,color:#00CCFF,stroke-width:2px;
+  classDef process fill:#151515,stroke:#00CCFF,color:#00CCFF,stroke-width:2px;
+  classDef result fill:#151515,stroke:#00CCFF,color:#00CCFF,stroke-width:2px;
+  classDef system fill:#151515,stroke:#00CCFF,color:#00CCFF,stroke-width:2px;
+  linkStyle default stroke:#00CCFF,stroke-width:2px;
+  style Coordination fill:#151515,stroke:#555555,color:#A7A7A7;
+  style Context fill:#151515,stroke:#555555,color:#A7A7A7;
+  style Outputs fill:#151515,stroke:#555555,color:#A7A7A7;
 ```
 
 </details>
@@ -344,24 +324,21 @@ flowchart TB
   class P project;
   class C department;
   class K capability;
-  classDef hub fill:#ffffff,stroke:#66788a,color:#10202b,stroke-width:2px;
-  classDef agent fill:#00ccff,stroke:#007ca0,color:#10202b;
-  classDef project fill:#b477f2,stroke:#7740ae,color:#151020;
-  classDef capability fill:#46b86a,stroke:#227741,color:#102317;
-  classDef department fill:#6c9bec,stroke:#365fa6,color:#101b30;
-  classDef tool fill:#00fecc,stroke:#007e67,color:#102520;
-  classDef process fill:#c18a52,stroke:#81572d,color:#21170c;
-  classDef result fill:#beb08e,stroke:#776544,color:#211a0e;
-  classDef system fill:#66869a,stroke:#405d70,color:#ffffff;
   class N hub;
-  style Context fill:#201c2b,stroke:#b477f2,color:#f3e8ff
-  style Coordination fill:#142630,stroke:#00ccff,color:#e5faff
-  style Outputs fill:#29271e,stroke:#beb08e,color:#fff5da
-  linkStyle 0 stroke:#00ccff,stroke-width:2px;
-  linkStyle 1 stroke:#b477f2,stroke-width:2px;
-  linkStyle 2 stroke:#beb08e,stroke-width:2px;
-  linkStyle 3 stroke:#6c9bec,stroke-width:2px;
-  linkStyle 4 stroke:#46b86a,stroke-width:2px;
+  classDef default fill:#151515,stroke:#FF6A00,color:#FF6A00,stroke-width:2px;
+  classDef hub fill:#151515,stroke:#FFFFFF,color:#FFFFFF,stroke-width:2px;
+  classDef agent fill:#151515,stroke:#FF6A00,color:#FF6A00,stroke-width:2px;
+  classDef project fill:#151515,stroke:#FF6A00,color:#FF6A00,stroke-width:2px;
+  classDef capability fill:#151515,stroke:#FF6A00,color:#FF6A00,stroke-width:2px;
+  classDef department fill:#151515,stroke:#FF6A00,color:#FF6A00,stroke-width:2px;
+  classDef tool fill:#151515,stroke:#FF6A00,color:#FF6A00,stroke-width:2px;
+  classDef process fill:#151515,stroke:#FF6A00,color:#FF6A00,stroke-width:2px;
+  classDef result fill:#151515,stroke:#FF6A00,color:#FF6A00,stroke-width:2px;
+  classDef system fill:#151515,stroke:#FF6A00,color:#FF6A00,stroke-width:2px;
+  linkStyle default stroke:#FF6A00,stroke-width:2px;
+  style Coordination fill:#151515,stroke:#555555,color:#A7A7A7;
+  style Context fill:#151515,stroke:#555555,color:#A7A7A7;
+  style Outputs fill:#151515,stroke:#555555,color:#A7A7A7;
 ```
 
 </details>
@@ -391,24 +368,21 @@ flowchart TB
   class P project;
   class C department;
   class K capability;
-  classDef hub fill:#ffffff,stroke:#66788a,color:#10202b,stroke-width:2px;
-  classDef agent fill:#00ccff,stroke:#007ca0,color:#10202b;
-  classDef project fill:#b477f2,stroke:#7740ae,color:#151020;
-  classDef capability fill:#46b86a,stroke:#227741,color:#102317;
-  classDef department fill:#6c9bec,stroke:#365fa6,color:#101b30;
-  classDef tool fill:#00fecc,stroke:#007e67,color:#102520;
-  classDef process fill:#c18a52,stroke:#81572d,color:#21170c;
-  classDef result fill:#beb08e,stroke:#776544,color:#211a0e;
-  classDef system fill:#66869a,stroke:#405d70,color:#ffffff;
   class N hub;
-  style Context fill:#201c2b,stroke:#b477f2,color:#f3e8ff
-  style Coordination fill:#142630,stroke:#00ccff,color:#e5faff
-  style Outputs fill:#29271e,stroke:#beb08e,color:#fff5da
-  linkStyle 0 stroke:#00ccff,stroke-width:2px;
-  linkStyle 1 stroke:#b477f2,stroke-width:2px;
-  linkStyle 2 stroke:#beb08e,stroke-width:2px;
-  linkStyle 3 stroke:#6c9bec,stroke-width:2px;
-  linkStyle 4 stroke:#46b86a,stroke-width:2px;
+  classDef default fill:#151515,stroke:#FFCB47,color:#FFCB47,stroke-width:2px;
+  classDef hub fill:#151515,stroke:#FFFFFF,color:#FFFFFF,stroke-width:2px;
+  classDef agent fill:#151515,stroke:#FFCB47,color:#FFCB47,stroke-width:2px;
+  classDef project fill:#151515,stroke:#FFCB47,color:#FFCB47,stroke-width:2px;
+  classDef capability fill:#151515,stroke:#FFCB47,color:#FFCB47,stroke-width:2px;
+  classDef department fill:#151515,stroke:#FFCB47,color:#FFCB47,stroke-width:2px;
+  classDef tool fill:#151515,stroke:#FFCB47,color:#FFCB47,stroke-width:2px;
+  classDef process fill:#151515,stroke:#FFCB47,color:#FFCB47,stroke-width:2px;
+  classDef result fill:#151515,stroke:#FFCB47,color:#FFCB47,stroke-width:2px;
+  classDef system fill:#151515,stroke:#FFCB47,color:#FFCB47,stroke-width:2px;
+  linkStyle default stroke:#FFCB47,stroke-width:2px;
+  style Coordination fill:#151515,stroke:#555555,color:#A7A7A7;
+  style Context fill:#151515,stroke:#555555,color:#A7A7A7;
+  style Outputs fill:#151515,stroke:#555555,color:#A7A7A7;
 ```
 
 </details>
@@ -438,24 +412,21 @@ flowchart TB
   class P project;
   class C department;
   class K capability;
-  classDef hub fill:#ffffff,stroke:#66788a,color:#10202b,stroke-width:2px;
-  classDef agent fill:#00ccff,stroke:#007ca0,color:#10202b;
-  classDef project fill:#b477f2,stroke:#7740ae,color:#151020;
-  classDef capability fill:#46b86a,stroke:#227741,color:#102317;
-  classDef department fill:#6c9bec,stroke:#365fa6,color:#101b30;
-  classDef tool fill:#00fecc,stroke:#007e67,color:#102520;
-  classDef process fill:#c18a52,stroke:#81572d,color:#21170c;
-  classDef result fill:#beb08e,stroke:#776544,color:#211a0e;
-  classDef system fill:#66869a,stroke:#405d70,color:#ffffff;
   class N hub;
-  style Context fill:#201c2b,stroke:#b477f2,color:#f3e8ff
-  style Coordination fill:#142630,stroke:#00ccff,color:#e5faff
-  style Outputs fill:#29271e,stroke:#beb08e,color:#fff5da
-  linkStyle 0 stroke:#00ccff,stroke-width:2px;
-  linkStyle 1 stroke:#b477f2,stroke-width:2px;
-  linkStyle 2 stroke:#beb08e,stroke-width:2px;
-  linkStyle 3 stroke:#6c9bec,stroke-width:2px;
-  linkStyle 4 stroke:#46b86a,stroke-width:2px;
+  classDef default fill:#151515,stroke:#00FECC,color:#00FECC,stroke-width:2px;
+  classDef hub fill:#151515,stroke:#FFFFFF,color:#FFFFFF,stroke-width:2px;
+  classDef agent fill:#151515,stroke:#00FECC,color:#00FECC,stroke-width:2px;
+  classDef project fill:#151515,stroke:#00FECC,color:#00FECC,stroke-width:2px;
+  classDef capability fill:#151515,stroke:#00FECC,color:#00FECC,stroke-width:2px;
+  classDef department fill:#151515,stroke:#00FECC,color:#00FECC,stroke-width:2px;
+  classDef tool fill:#151515,stroke:#00FECC,color:#00FECC,stroke-width:2px;
+  classDef process fill:#151515,stroke:#00FECC,color:#00FECC,stroke-width:2px;
+  classDef result fill:#151515,stroke:#00FECC,color:#00FECC,stroke-width:2px;
+  classDef system fill:#151515,stroke:#00FECC,color:#00FECC,stroke-width:2px;
+  linkStyle default stroke:#00FECC,stroke-width:2px;
+  style Coordination fill:#151515,stroke:#555555,color:#A7A7A7;
+  style Context fill:#151515,stroke:#555555,color:#A7A7A7;
+  style Outputs fill:#151515,stroke:#555555,color:#A7A7A7;
 ```
 
 </details>
@@ -485,24 +456,21 @@ flowchart TB
   class P project;
   class C department;
   class K capability;
-  classDef hub fill:#ffffff,stroke:#66788a,color:#10202b,stroke-width:2px;
-  classDef agent fill:#00ccff,stroke:#007ca0,color:#10202b;
-  classDef project fill:#b477f2,stroke:#7740ae,color:#151020;
-  classDef capability fill:#46b86a,stroke:#227741,color:#102317;
-  classDef department fill:#6c9bec,stroke:#365fa6,color:#101b30;
-  classDef tool fill:#00fecc,stroke:#007e67,color:#102520;
-  classDef process fill:#c18a52,stroke:#81572d,color:#21170c;
-  classDef result fill:#beb08e,stroke:#776544,color:#211a0e;
-  classDef system fill:#66869a,stroke:#405d70,color:#ffffff;
   class N hub;
-  style Context fill:#201c2b,stroke:#b477f2,color:#f3e8ff
-  style Coordination fill:#142630,stroke:#00ccff,color:#e5faff
-  style Outputs fill:#29271e,stroke:#beb08e,color:#fff5da
-  linkStyle 0 stroke:#00ccff,stroke-width:2px;
-  linkStyle 1 stroke:#b477f2,stroke-width:2px;
-  linkStyle 2 stroke:#beb08e,stroke-width:2px;
-  linkStyle 3 stroke:#6c9bec,stroke-width:2px;
-  linkStyle 4 stroke:#46b86a,stroke-width:2px;
+  classDef default fill:#151515,stroke:#C1FF29,color:#C1FF29,stroke-width:2px;
+  classDef hub fill:#151515,stroke:#FFFFFF,color:#FFFFFF,stroke-width:2px;
+  classDef agent fill:#151515,stroke:#C1FF29,color:#C1FF29,stroke-width:2px;
+  classDef project fill:#151515,stroke:#C1FF29,color:#C1FF29,stroke-width:2px;
+  classDef capability fill:#151515,stroke:#C1FF29,color:#C1FF29,stroke-width:2px;
+  classDef department fill:#151515,stroke:#C1FF29,color:#C1FF29,stroke-width:2px;
+  classDef tool fill:#151515,stroke:#C1FF29,color:#C1FF29,stroke-width:2px;
+  classDef process fill:#151515,stroke:#C1FF29,color:#C1FF29,stroke-width:2px;
+  classDef result fill:#151515,stroke:#C1FF29,color:#C1FF29,stroke-width:2px;
+  classDef system fill:#151515,stroke:#C1FF29,color:#C1FF29,stroke-width:2px;
+  linkStyle default stroke:#C1FF29,stroke-width:2px;
+  style Coordination fill:#151515,stroke:#555555,color:#A7A7A7;
+  style Context fill:#151515,stroke:#555555,color:#A7A7A7;
+  style Outputs fill:#151515,stroke:#555555,color:#A7A7A7;
 ```
 
 </details>
@@ -541,18 +509,21 @@ flowchart TB
   class R,Q system;
   class T,V tool;
   class P,RP process;
-  classDef hub fill:#ffffff,stroke:#66788a,color:#10202b,stroke-width:2px;
-  classDef agent fill:#00ccff,stroke:#007ca0,color:#10202b;
-  classDef project fill:#b477f2,stroke:#7740ae,color:#151020;
-  classDef capability fill:#46b86a,stroke:#227741,color:#102317;
-  classDef department fill:#6c9bec,stroke:#365fa6,color:#101b30;
-  classDef tool fill:#00fecc,stroke:#007e67,color:#102520;
-  classDef process fill:#c18a52,stroke:#81572d,color:#21170c;
-  classDef result fill:#beb08e,stroke:#776544,color:#211a0e;
-  classDef system fill:#66869a,stroke:#405d70,color:#ffffff;
-  style Context fill:#201c2b,stroke:#b477f2,color:#f3e8ff
-  style Processing fill:#30251b,stroke:#c18a52,color:#fff1df
-  style Outputs fill:#29271e,stroke:#beb08e,color:#fff5da
+  classDef default fill:#151515,stroke:#A7A7A7,color:#A7A7A7,stroke-width:2px;
+  classDef hub fill:#151515,stroke:#FFFFFF,color:#FFFFFF,stroke-width:2px;
+  classDef agent fill:#151515,stroke:#00CCFF,color:#00CCFF,stroke-width:2px;
+  classDef project fill:#151515,stroke:#B477F2,color:#B477F2,stroke-width:2px;
+  classDef capability fill:#151515,stroke:#C1FF29,color:#C1FF29,stroke-width:2px;
+  classDef department fill:#151515,stroke:#00FECC,color:#00FECC,stroke-width:2px;
+  classDef tool fill:#151515,stroke:#00CCFF,color:#00CCFF,stroke-width:2px;
+  classDef process fill:#151515,stroke:#B477F2,color:#B477F2,stroke-width:2px;
+  classDef result fill:#151515,stroke:#C1FF29,color:#C1FF29,stroke-width:2px;
+  classDef system fill:#151515,stroke:#00FECC,color:#00FECC,stroke-width:2px;
+  linkStyle default stroke:#A7A7A7,stroke-width:2px;
+  linkStyle 6 stroke:#FFFFFF,stroke-width:3px;
+  style Context fill:#151515,stroke:#555555,color:#A7A7A7;
+  style Processing fill:#151515,stroke:#555555,color:#A7A7A7;
+  style Outputs fill:#151515,stroke:#555555,color:#A7A7A7;
 ```
 
 ## MCP execution and outputs
@@ -593,23 +564,30 @@ flowchart TB
   class P,B,F,E result;
   class T,S,R tool;
   class J,V,G,A,W process;
-  classDef hub fill:#ffffff,stroke:#66788a,color:#10202b,stroke-width:2px;
-  classDef agent fill:#00ccff,stroke:#007ca0,color:#10202b;
-  classDef project fill:#b477f2,stroke:#7740ae,color:#151020;
-  classDef capability fill:#46b86a,stroke:#227741,color:#102317;
-  classDef department fill:#6c9bec,stroke:#365fa6,color:#101b30;
-  classDef tool fill:#00fecc,stroke:#007e67,color:#102520;
-  classDef process fill:#c18a52,stroke:#81572d,color:#21170c;
-  classDef result fill:#beb08e,stroke:#776544,color:#211a0e;
-  classDef system fill:#66869a,stroke:#405d70,color:#ffffff;
-  style Context fill:#201c2b,stroke:#b477f2,color:#f3e8ff
-  style Processing fill:#30251b,stroke:#c18a52,color:#fff1df
-  style Outputs fill:#29271e,stroke:#beb08e,color:#fff5da
+  classDef default fill:#151515,stroke:#A7A7A7,color:#A7A7A7,stroke-width:2px;
+  classDef hub fill:#151515,stroke:#FFFFFF,color:#FFFFFF,stroke-width:2px;
+  classDef agent fill:#151515,stroke:#00CCFF,color:#00CCFF,stroke-width:2px;
+  classDef project fill:#151515,stroke:#B477F2,color:#B477F2,stroke-width:2px;
+  classDef capability fill:#151515,stroke:#C1FF29,color:#C1FF29,stroke-width:2px;
+  classDef department fill:#151515,stroke:#00FECC,color:#00FECC,stroke-width:2px;
+  classDef tool fill:#151515,stroke:#00CCFF,color:#00CCFF,stroke-width:2px;
+  classDef process fill:#151515,stroke:#B477F2,color:#B477F2,stroke-width:2px;
+  classDef result fill:#151515,stroke:#C1FF29,color:#C1FF29,stroke-width:2px;
+  classDef system fill:#151515,stroke:#00FECC,color:#00FECC,stroke-width:2px;
+  linkStyle default stroke:#A7A7A7,stroke-width:2px;
+  linkStyle 0 stroke:#FFFFFF,stroke-width:3px;
+  style Context fill:#151515,stroke:#555555,color:#A7A7A7;
+  style Processing fill:#151515,stroke:#555555,color:#A7A7A7;
+  style Outputs fill:#151515,stroke:#555555,color:#A7A7A7;
 ```
 
 ## Reading the colors
 
-Colors identify node classes, not project ownership: white = Noesis, cyan = agent or tool, violet = project, green = capability, blue = department. The execution view distinguishes process, system and result nodes. Edges are labeled with their relationship or operation; dotted arrows indicate reads. The interactive view shows the same selected relationships with zoom and focus.
+Nodes use a neutral near-black surface. Colored outlines and labels carry the identity; arrows retain their direction and relationship labels. Each project uses its own accent. White is reserved for the central hub or an exceptional critical invocation, not a ninth project color.
+
+The Vantablack accents are amber `#FFCB47`, cyan `#00CCFF`, lime `#C1FF29`, crimson `#FF2666`, violet `#B477F2` and turquoise `#00FECC`. Cyclamen `#FF00A8` and orange `#FF6A00` extend the project set. Neutral gray denotes shared or unclassified elements.
+
+Project assignments: Black Temple · crimson; Spinekraft · turquoise; Tornveil · lime; NMITY · amber; Helicomnium · violet; Holokrom · cyan; Kranialux · orange; Altaparte · cyclamen. Character shares violet. These are documentation accents, not a replacement for each project's full artistic palette. White highlights the central Noesis hub or a critical MCP invocation; it is not assigned to a project.
 
 ## Status
 
