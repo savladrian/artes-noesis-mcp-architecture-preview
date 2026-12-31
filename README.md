@@ -105,6 +105,30 @@ flowchart LR
 
 [Open the interactive topology](https://savladrian.github.io/artes-noesis-mcp-architecture-preview/) · [Static overview](architecture.svg)
 
+## How the boxes connect
+
+The arrows in the ecosystem diagrams describe **typed relationships**, not messages being sent or code being executed. Read each arrow from its source to its target. The public diagrams are a selected projection of the registry, not a live copy of the Obsidian vault.
+
+| Arrow | What the connection means |
+|---|---|
+| `Noesis → DELEGATES_TO → Designer` | Noesis identifies the specialist responsible for the domain. This edge records delegation in the architecture; it does not itself launch an agent. |
+| `Noesis → GOVERNS → Project` | The project is within Noesis's coordination scope. It is a separate relationship from delegation to the designer. |
+| `Designer → WORKS_ON → Project` | Associates the designer with the project context used for that domain. |
+| `Designer → MEMBER_OF → Creative Department` | Records organizational membership, not a request or an output. |
+| `Designer → HAS_CAPABILITY → Capability` | Declares a capability of that designer. It is not evidence that a tool is installed or that an artifact was produced. |
+
+For example, in the **Black Temple** scope, Noesis delegates to Black Temple Designer and governs Black Temple. The designer works on Black Temple, belongs to Creative Department, and declares The Black Temple Tattoo Artwork. These are five distinct edges; the capability is not the project itself.
+
+### How the connections are represented
+
+The source registry describes entities and typed relationships. In this preview, each Mermaid arrow is written explicitly as `source -->|RELATION| target`. The interactive viewer represents the same kind of connection with node IDs and an edge containing `a` (source ID), `b` (target ID), and `t` (relationship type). Selecting a node highlights its incoming and outgoing edges; selecting an arrow shows the relation. Colors help distinguish types but do not determine the connection. These preview diagrams are maintained as a public snapshot, not a live synchronization of the private registry.
+
+### How MCP components actually communicate
+
+The **planning** and **execution** diagrams describe a different kind of connection: calls, reads and returned data. A task specification enters `plan_task`; the routing planner reads the registry and runtime configuration and returns a `TaskPlan`. A plan may be ready, need clarification or be blocked. `validate_plan` checks the plan again; planning alone does not run an adapter.
+
+For execution, `execute_task` passes the plan or its registered ID to the job manager. The manager revalidates it, checks resource availability when required, and dispatches only permitted adapter steps. Job state and step receipts are persisted; artifacts and hashes are included only when produced. `get_job_status` and `get_evidence` read the recorded state and evidence. A blocked or failed job is not a successful output. Dotted arrows in the planning and execution diagrams indicate reads or checks rather than an additional execution path.
+
 ### Project scopes
 
 <details>
@@ -590,4 +614,3 @@ Colors identify node classes, not project ownership: white = Noesis, cyan = agen
 ## Status
 
 The ecosystem view is a selected projection, not the complete Obsidian graph. The public view omits private notes, paths, credentials and model files. Availability is checked at runtime; catalog membership alone is not qualification. The private implementation remains under validation.
-
