@@ -6,69 +6,73 @@ This documentation describes a public projection of the ecosystem's typed relati
 
 ## Ecosystem topology
 
-The following edges are documented relationships, **not** a sequence of execution. Noesis governs the projects and delegates to their designers; each designer works on the corresponding project. Expand a project scope for its department and declared capability. A declared capability is not proof of runtime readiness.
+The overview shows the documented delegation and project relationships, grouped by project. Direct governance, department membership and declared capabilities are shown in each expanded project scope below. These are structural relationships, not an execution sequence or proof of runtime readiness.
 
 ```mermaid
-flowchart TB
+flowchart LR
   N["Noesis"]
-  subgraph Coordination["Coordination · agents"]
-    D0["ALTAPARTE Designer"]
-    D1["Black Temple Designer"]
-    D2["Helicomnium Designer"]
-    D3["Holokrom Designer"]
-    D4["Kranialux Designer"]
-    D5["NMITY Designer"]
-    D6["Spinekraft Designer"]
-    D7["Tornveil Designer"]
-  end
-  subgraph Context["Context · projects"]
-    P0["ALTAPARTE"]
-    P1["Black Temple"]
-    P2["Helicomnium"]
-    P3["Holokrom"]
-    P4["Kranialux"]
-    P5["NMITY"]
-    P6["Spinekraft"]
-    P7["Tornveil"]
+  subgraph B0["Black Temple · project scope"]
+    D0["Black Temple Designer"]
+    P0["Black Temple"]
+    D0 -->|WORKS_ON| P0
   end
   N -->|DELEGATES_TO| D0
-  N -->|GOVERNS| P0
-  D0 -->|WORKS_ON| P0
   class D0 agent;
   class P0 project;
+  subgraph B1["Spinekraft · project scope"]
+    D1["Spinekraft Designer"]
+    P1["Spinekraft"]
+    D1 -->|WORKS_ON| P1
+  end
   N -->|DELEGATES_TO| D1
-  N -->|GOVERNS| P1
-  D1 -->|WORKS_ON| P1
   class D1 agent;
   class P1 project;
+  subgraph B2["Tornveil · project scope"]
+    D2["Tornveil Designer"]
+    P2["Tornveil"]
+    D2 -->|WORKS_ON| P2
+  end
   N -->|DELEGATES_TO| D2
-  N -->|GOVERNS| P2
-  D2 -->|WORKS_ON| P2
   class D2 agent;
   class P2 project;
+  subgraph B3["NMITY · project scope"]
+    D3["NMITY Designer"]
+    P3["NMITY"]
+    D3 -->|WORKS_ON| P3
+  end
   N -->|DELEGATES_TO| D3
-  N -->|GOVERNS| P3
-  D3 -->|WORKS_ON| P3
   class D3 agent;
   class P3 project;
+  subgraph B4["Helicomnium · project scope"]
+    D4["Helicomnium Designer"]
+    P4["Helicomnium"]
+    D4 -->|WORKS_ON| P4
+  end
   N -->|DELEGATES_TO| D4
-  N -->|GOVERNS| P4
-  D4 -->|WORKS_ON| P4
   class D4 agent;
   class P4 project;
+  subgraph B5["Holokrom · project scope"]
+    D5["Holokrom Designer"]
+    P5["Holokrom"]
+    D5 -->|WORKS_ON| P5
+  end
   N -->|DELEGATES_TO| D5
-  N -->|GOVERNS| P5
-  D5 -->|WORKS_ON| P5
   class D5 agent;
   class P5 project;
+  subgraph B6["Kranialux · project scope"]
+    D6["Kranialux Designer"]
+    P6["Kranialux"]
+    D6 -->|WORKS_ON| P6
+  end
   N -->|DELEGATES_TO| D6
-  N -->|GOVERNS| P6
-  D6 -->|WORKS_ON| P6
   class D6 agent;
   class P6 project;
+  subgraph B7["ALTAPARTE · project scope"]
+    D7["ALTAPARTE Designer"]
+    P7["ALTAPARTE"]
+    D7 -->|WORKS_ON| P7
+  end
   N -->|DELEGATES_TO| D7
-  N -->|GOVERNS| P7
-  D7 -->|WORKS_ON| P7
   class D7 agent;
   class P7 project;
   classDef hub fill:#ffffff,stroke:#66788a,color:#10202b,stroke-width:2px;
@@ -81,8 +85,22 @@ flowchart TB
   classDef result fill:#beb08e,stroke:#776544,color:#211a0e;
   classDef system fill:#66869a,stroke:#405d70,color:#ffffff;
   class N hub;
-  style Coordination fill:#142630,stroke:#00ccff,color:#e5faff
-  style Context fill:#201c2b,stroke:#b477f2,color:#f3e8ff
+  linkStyle 0 stroke:#beb08e,stroke-width:2px;
+  linkStyle 1 stroke:#00ccff,stroke-width:2px;
+  linkStyle 2 stroke:#beb08e,stroke-width:2px;
+  linkStyle 3 stroke:#00ccff,stroke-width:2px;
+  linkStyle 4 stroke:#beb08e,stroke-width:2px;
+  linkStyle 5 stroke:#00ccff,stroke-width:2px;
+  linkStyle 6 stroke:#beb08e,stroke-width:2px;
+  linkStyle 7 stroke:#00ccff,stroke-width:2px;
+  linkStyle 8 stroke:#beb08e,stroke-width:2px;
+  linkStyle 9 stroke:#00ccff,stroke-width:2px;
+  linkStyle 10 stroke:#beb08e,stroke-width:2px;
+  linkStyle 11 stroke:#00ccff,stroke-width:2px;
+  linkStyle 12 stroke:#beb08e,stroke-width:2px;
+  linkStyle 13 stroke:#00ccff,stroke-width:2px;
+  linkStyle 14 stroke:#beb08e,stroke-width:2px;
+  linkStyle 15 stroke:#00ccff,stroke-width:2px;
 ```
 
 [Open the interactive topology](https://savladrian.github.io/artes-noesis-mcp-architecture-preview/) · [Static overview](architecture.svg)
@@ -127,6 +145,11 @@ flowchart TB
   style Context fill:#201c2b,stroke:#b477f2,color:#f3e8ff
   style Coordination fill:#142630,stroke:#00ccff,color:#e5faff
   style Outputs fill:#29271e,stroke:#beb08e,color:#fff5da
+  linkStyle 0 stroke:#00ccff,stroke-width:2px;
+  linkStyle 1 stroke:#b477f2,stroke-width:2px;
+  linkStyle 2 stroke:#beb08e,stroke-width:2px;
+  linkStyle 3 stroke:#6c9bec,stroke-width:2px;
+  linkStyle 4 stroke:#46b86a,stroke-width:2px;
 ```
 
 </details>
@@ -169,6 +192,11 @@ flowchart TB
   style Context fill:#201c2b,stroke:#b477f2,color:#f3e8ff
   style Coordination fill:#142630,stroke:#00ccff,color:#e5faff
   style Outputs fill:#29271e,stroke:#beb08e,color:#fff5da
+  linkStyle 0 stroke:#00ccff,stroke-width:2px;
+  linkStyle 1 stroke:#b477f2,stroke-width:2px;
+  linkStyle 2 stroke:#beb08e,stroke-width:2px;
+  linkStyle 3 stroke:#6c9bec,stroke-width:2px;
+  linkStyle 4 stroke:#46b86a,stroke-width:2px;
 ```
 
 </details>
@@ -211,6 +239,11 @@ flowchart TB
   style Context fill:#201c2b,stroke:#b477f2,color:#f3e8ff
   style Coordination fill:#142630,stroke:#00ccff,color:#e5faff
   style Outputs fill:#29271e,stroke:#beb08e,color:#fff5da
+  linkStyle 0 stroke:#00ccff,stroke-width:2px;
+  linkStyle 1 stroke:#b477f2,stroke-width:2px;
+  linkStyle 2 stroke:#beb08e,stroke-width:2px;
+  linkStyle 3 stroke:#6c9bec,stroke-width:2px;
+  linkStyle 4 stroke:#46b86a,stroke-width:2px;
 ```
 
 </details>
@@ -253,6 +286,11 @@ flowchart TB
   style Context fill:#201c2b,stroke:#b477f2,color:#f3e8ff
   style Coordination fill:#142630,stroke:#00ccff,color:#e5faff
   style Outputs fill:#29271e,stroke:#beb08e,color:#fff5da
+  linkStyle 0 stroke:#00ccff,stroke-width:2px;
+  linkStyle 1 stroke:#b477f2,stroke-width:2px;
+  linkStyle 2 stroke:#beb08e,stroke-width:2px;
+  linkStyle 3 stroke:#6c9bec,stroke-width:2px;
+  linkStyle 4 stroke:#46b86a,stroke-width:2px;
 ```
 
 </details>
@@ -295,6 +333,11 @@ flowchart TB
   style Context fill:#201c2b,stroke:#b477f2,color:#f3e8ff
   style Coordination fill:#142630,stroke:#00ccff,color:#e5faff
   style Outputs fill:#29271e,stroke:#beb08e,color:#fff5da
+  linkStyle 0 stroke:#00ccff,stroke-width:2px;
+  linkStyle 1 stroke:#b477f2,stroke-width:2px;
+  linkStyle 2 stroke:#beb08e,stroke-width:2px;
+  linkStyle 3 stroke:#6c9bec,stroke-width:2px;
+  linkStyle 4 stroke:#46b86a,stroke-width:2px;
 ```
 
 </details>
@@ -337,6 +380,11 @@ flowchart TB
   style Context fill:#201c2b,stroke:#b477f2,color:#f3e8ff
   style Coordination fill:#142630,stroke:#00ccff,color:#e5faff
   style Outputs fill:#29271e,stroke:#beb08e,color:#fff5da
+  linkStyle 0 stroke:#00ccff,stroke-width:2px;
+  linkStyle 1 stroke:#b477f2,stroke-width:2px;
+  linkStyle 2 stroke:#beb08e,stroke-width:2px;
+  linkStyle 3 stroke:#6c9bec,stroke-width:2px;
+  linkStyle 4 stroke:#46b86a,stroke-width:2px;
 ```
 
 </details>
@@ -379,6 +427,11 @@ flowchart TB
   style Context fill:#201c2b,stroke:#b477f2,color:#f3e8ff
   style Coordination fill:#142630,stroke:#00ccff,color:#e5faff
   style Outputs fill:#29271e,stroke:#beb08e,color:#fff5da
+  linkStyle 0 stroke:#00ccff,stroke-width:2px;
+  linkStyle 1 stroke:#b477f2,stroke-width:2px;
+  linkStyle 2 stroke:#beb08e,stroke-width:2px;
+  linkStyle 3 stroke:#6c9bec,stroke-width:2px;
+  linkStyle 4 stroke:#46b86a,stroke-width:2px;
 ```
 
 </details>
@@ -421,6 +474,11 @@ flowchart TB
   style Context fill:#201c2b,stroke:#b477f2,color:#f3e8ff
   style Coordination fill:#142630,stroke:#00ccff,color:#e5faff
   style Outputs fill:#29271e,stroke:#beb08e,color:#fff5da
+  linkStyle 0 stroke:#00ccff,stroke-width:2px;
+  linkStyle 1 stroke:#b477f2,stroke-width:2px;
+  linkStyle 2 stroke:#beb08e,stroke-width:2px;
+  linkStyle 3 stroke:#6c9bec,stroke-width:2px;
+  linkStyle 4 stroke:#46b86a,stroke-width:2px;
 ```
 
 </details>
