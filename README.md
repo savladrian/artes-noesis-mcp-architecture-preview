@@ -576,6 +576,8 @@ flowchart TB
 
 ## MCP execution and outputs
 
+[Open the aligned interactive execution view](https://savladrian.github.io/artes-noesis-mcp-architecture-preview/index.html?view=execution)
+
 Execution revalidates the plan. Resource arbitration applies when required. Job state and evidence can be read separately; an artifact exists only when a permitted adapter actually produces it.
 
 ```mermaid
