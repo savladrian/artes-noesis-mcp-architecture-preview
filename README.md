@@ -9,6 +9,7 @@ This documentation describes a public projection of the ecosystem's typed relati
 The overview shows the documented delegation and project relationships, grouped by project. Direct governance, department membership and declared capabilities are shown in each expanded project scope below. These are structural relationships, not an execution sequence or proof of runtime readiness.
 
 ```mermaid
+%%{init: {"theme":"base","look":"classic","themeVariables":{"darkMode":true,"background":"#000000","primaryColor":"transparent","secondaryColor":"transparent","tertiaryColor":"transparent","clusterBkg":"transparent","clusterBorder":"#555555","edgeLabelBackground":"#000000"},"themeCSS":"& { background-color:#000000 !important; } .node rect, .node polygon, .node path, .node circle, .cluster rect { fill:transparent !important; filter:none !important; box-shadow:none !important; } .node, .cluster, .edgePath path, .flowchart-link, .edgeLabel, .label { filter:none !important; box-shadow:none !important; } .edgeLabel, .edgeLabel rect, .edgeLabel span { background-color:transparent !important; fill:transparent !important; }"}}%%
 flowchart LR
   N["Noesis"]
   subgraph B0["Black Temple · project scope"]
@@ -60,23 +61,23 @@ flowchart LR
   end
   N -->|DELEGATES_TO| D7
   class N hub;
-  classDef p0 fill:#151515,stroke:#FF2666,color:#FF2666,stroke-width:2px;
+  classDef p0 fill:transparent,stroke:#FF2666,color:#FF2666,stroke-width:2px,filter:none;
   class D0,P0 p0;
-  classDef p1 fill:#151515,stroke:#00FECC,color:#00FECC,stroke-width:2px;
+  classDef p1 fill:transparent,stroke:#00FECC,color:#00FECC,stroke-width:2px,filter:none;
   class D1,P1 p1;
-  classDef p2 fill:#151515,stroke:#C1FF29,color:#C1FF29,stroke-width:2px;
+  classDef p2 fill:transparent,stroke:#C1FF29,color:#C1FF29,stroke-width:2px,filter:none;
   class D2,P2 p2;
-  classDef p3 fill:#151515,stroke:#FFCB47,color:#FFCB47,stroke-width:2px;
+  classDef p3 fill:transparent,stroke:#FFCB47,color:#FFCB47,stroke-width:2px,filter:none;
   class D3,P3 p3;
-  classDef p4 fill:#151515,stroke:#B477F2,color:#B477F2,stroke-width:2px;
+  classDef p4 fill:transparent,stroke:#B477F2,color:#B477F2,stroke-width:2px,filter:none;
   class D4,P4 p4;
-  classDef p5 fill:#151515,stroke:#00CCFF,color:#00CCFF,stroke-width:2px;
+  classDef p5 fill:transparent,stroke:#00CCFF,color:#00CCFF,stroke-width:2px,filter:none;
   class D5,P5 p5;
-  classDef p6 fill:#151515,stroke:#FF6A00,color:#FF6A00,stroke-width:2px;
+  classDef p6 fill:transparent,stroke:#FF6A00,color:#FF6A00,stroke-width:2px,filter:none;
   class D6,P6 p6;
-  classDef p7 fill:#151515,stroke:#FF00A8,color:#FF00A8,stroke-width:2px;
+  classDef p7 fill:transparent,stroke:#FF00A8,color:#FF00A8,stroke-width:2px,filter:none;
   class D7,P7 p7;
-  classDef hub fill:#151515,stroke:#FFFFFF,color:#FFFFFF,stroke-width:2px;
+  classDef hub fill:transparent,stroke:#FFFFFF,color:#FFFFFF,stroke-width:2px,filter:none;
   linkStyle 0 stroke:#FF2666,stroke-width:2px;
   linkStyle 1 stroke:#FF2666,stroke-width:2px;
   linkStyle 2 stroke:#00FECC,stroke-width:2px;
@@ -93,6 +94,14 @@ flowchart LR
   linkStyle 13 stroke:#FF6A00,stroke-width:2px;
   linkStyle 14 stroke:#FF00A8,stroke-width:2px;
   linkStyle 15 stroke:#FF00A8,stroke-width:2px;
+  style B0 fill:transparent,stroke:#FF2666,color:#FF2666,stroke-width:1px,filter:none;
+  style B1 fill:transparent,stroke:#00FECC,color:#00FECC,stroke-width:1px,filter:none;
+  style B2 fill:transparent,stroke:#C1FF29,color:#C1FF29,stroke-width:1px,filter:none;
+  style B3 fill:transparent,stroke:#FFCB47,color:#FFCB47,stroke-width:1px,filter:none;
+  style B4 fill:transparent,stroke:#B477F2,color:#B477F2,stroke-width:1px,filter:none;
+  style B5 fill:transparent,stroke:#00CCFF,color:#00CCFF,stroke-width:1px,filter:none;
+  style B6 fill:transparent,stroke:#FF6A00,color:#FF6A00,stroke-width:1px,filter:none;
+  style B7 fill:transparent,stroke:#FF00A8,color:#FF00A8,stroke-width:1px,filter:none;
 ```
 
 [Open the interactive topology](https://savladrian.github.io/artes-noesis-mcp-architecture-preview/) · [Static overview](architecture.svg)
@@ -127,6 +136,7 @@ For execution, `execute_task` passes the plan or its registered ID to the job ma
 <summary>ALTAPARTE · typed relationships</summary>
 
 ```mermaid
+%%{init: {"theme":"base","look":"classic","themeVariables":{"darkMode":true,"background":"#000000","primaryColor":"transparent","secondaryColor":"transparent","tertiaryColor":"transparent","clusterBkg":"transparent","clusterBorder":"#555555","edgeLabelBackground":"#000000"},"themeCSS":"& { background-color:#000000 !important; } .node rect, .node polygon, .node path, .node circle, .cluster rect { fill:transparent !important; filter:none !important; box-shadow:none !important; } .node, .cluster, .edgePath path, .flowchart-link, .edgeLabel, .label { filter:none !important; box-shadow:none !important; } .edgeLabel, .edgeLabel rect, .edgeLabel span { background-color:transparent !important; fill:transparent !important; }"}}%%
 flowchart TB
   N["Noesis"]
   subgraph Coordination["Coordination"]
@@ -149,20 +159,20 @@ flowchart TB
   class C department;
   class K capability;
   class N hub;
-  classDef default fill:#151515,stroke:#FF00A8,color:#FF00A8,stroke-width:2px;
-  classDef hub fill:#151515,stroke:#FFFFFF,color:#FFFFFF,stroke-width:2px;
-  classDef agent fill:#151515,stroke:#FF00A8,color:#FF00A8,stroke-width:2px;
-  classDef project fill:#151515,stroke:#FF00A8,color:#FF00A8,stroke-width:2px;
-  classDef capability fill:#151515,stroke:#FF00A8,color:#FF00A8,stroke-width:2px;
-  classDef department fill:#151515,stroke:#FF00A8,color:#FF00A8,stroke-width:2px;
-  classDef tool fill:#151515,stroke:#FF00A8,color:#FF00A8,stroke-width:2px;
-  classDef process fill:#151515,stroke:#FF00A8,color:#FF00A8,stroke-width:2px;
-  classDef result fill:#151515,stroke:#FF00A8,color:#FF00A8,stroke-width:2px;
-  classDef system fill:#151515,stroke:#FF00A8,color:#FF00A8,stroke-width:2px;
+  classDef default fill:transparent,stroke:#FF00A8,color:#FF00A8,stroke-width:2px,filter:none;
+  classDef hub fill:transparent,stroke:#FFFFFF,color:#FFFFFF,stroke-width:2px,filter:none;
+  classDef agent fill:transparent,stroke:#FF00A8,color:#FF00A8,stroke-width:2px,filter:none;
+  classDef project fill:transparent,stroke:#FF00A8,color:#FF00A8,stroke-width:2px,filter:none;
+  classDef capability fill:transparent,stroke:#FF00A8,color:#FF00A8,stroke-width:2px,filter:none;
+  classDef department fill:transparent,stroke:#FF00A8,color:#FF00A8,stroke-width:2px,filter:none;
+  classDef tool fill:transparent,stroke:#FF00A8,color:#FF00A8,stroke-width:2px,filter:none;
+  classDef process fill:transparent,stroke:#FF00A8,color:#FF00A8,stroke-width:2px,filter:none;
+  classDef result fill:transparent,stroke:#FF00A8,color:#FF00A8,stroke-width:2px,filter:none;
+  classDef system fill:transparent,stroke:#FF00A8,color:#FF00A8,stroke-width:2px,filter:none;
   linkStyle default stroke:#FF00A8,stroke-width:2px;
-  style Coordination fill:#151515,stroke:#555555,color:#A7A7A7;
-  style Context fill:#151515,stroke:#555555,color:#A7A7A7;
-  style Outputs fill:#151515,stroke:#555555,color:#A7A7A7;
+  style Coordination fill:transparent,stroke:#555555,color:#A7A7A7;
+  style Context fill:transparent,stroke:#555555,color:#A7A7A7;
+  style Outputs fill:transparent,stroke:#555555,color:#A7A7A7;
 ```
 
 </details>
@@ -171,6 +181,7 @@ flowchart TB
 <summary>Black Temple · typed relationships</summary>
 
 ```mermaid
+%%{init: {"theme":"base","look":"classic","themeVariables":{"darkMode":true,"background":"#000000","primaryColor":"transparent","secondaryColor":"transparent","tertiaryColor":"transparent","clusterBkg":"transparent","clusterBorder":"#555555","edgeLabelBackground":"#000000"},"themeCSS":"& { background-color:#000000 !important; } .node rect, .node polygon, .node path, .node circle, .cluster rect { fill:transparent !important; filter:none !important; box-shadow:none !important; } .node, .cluster, .edgePath path, .flowchart-link, .edgeLabel, .label { filter:none !important; box-shadow:none !important; } .edgeLabel, .edgeLabel rect, .edgeLabel span { background-color:transparent !important; fill:transparent !important; }"}}%%
 flowchart TB
   N["Noesis"]
   subgraph Coordination["Coordination"]
@@ -193,20 +204,20 @@ flowchart TB
   class C department;
   class K capability;
   class N hub;
-  classDef default fill:#151515,stroke:#FF2666,color:#FF2666,stroke-width:2px;
-  classDef hub fill:#151515,stroke:#FFFFFF,color:#FFFFFF,stroke-width:2px;
-  classDef agent fill:#151515,stroke:#FF2666,color:#FF2666,stroke-width:2px;
-  classDef project fill:#151515,stroke:#FF2666,color:#FF2666,stroke-width:2px;
-  classDef capability fill:#151515,stroke:#FF2666,color:#FF2666,stroke-width:2px;
-  classDef department fill:#151515,stroke:#FF2666,color:#FF2666,stroke-width:2px;
-  classDef tool fill:#151515,stroke:#FF2666,color:#FF2666,stroke-width:2px;
-  classDef process fill:#151515,stroke:#FF2666,color:#FF2666,stroke-width:2px;
-  classDef result fill:#151515,stroke:#FF2666,color:#FF2666,stroke-width:2px;
-  classDef system fill:#151515,stroke:#FF2666,color:#FF2666,stroke-width:2px;
+  classDef default fill:transparent,stroke:#FF2666,color:#FF2666,stroke-width:2px,filter:none;
+  classDef hub fill:transparent,stroke:#FFFFFF,color:#FFFFFF,stroke-width:2px,filter:none;
+  classDef agent fill:transparent,stroke:#FF2666,color:#FF2666,stroke-width:2px,filter:none;
+  classDef project fill:transparent,stroke:#FF2666,color:#FF2666,stroke-width:2px,filter:none;
+  classDef capability fill:transparent,stroke:#FF2666,color:#FF2666,stroke-width:2px,filter:none;
+  classDef department fill:transparent,stroke:#FF2666,color:#FF2666,stroke-width:2px,filter:none;
+  classDef tool fill:transparent,stroke:#FF2666,color:#FF2666,stroke-width:2px,filter:none;
+  classDef process fill:transparent,stroke:#FF2666,color:#FF2666,stroke-width:2px,filter:none;
+  classDef result fill:transparent,stroke:#FF2666,color:#FF2666,stroke-width:2px,filter:none;
+  classDef system fill:transparent,stroke:#FF2666,color:#FF2666,stroke-width:2px,filter:none;
   linkStyle default stroke:#FF2666,stroke-width:2px;
-  style Coordination fill:#151515,stroke:#555555,color:#A7A7A7;
-  style Context fill:#151515,stroke:#555555,color:#A7A7A7;
-  style Outputs fill:#151515,stroke:#555555,color:#A7A7A7;
+  style Coordination fill:transparent,stroke:#555555,color:#A7A7A7;
+  style Context fill:transparent,stroke:#555555,color:#A7A7A7;
+  style Outputs fill:transparent,stroke:#555555,color:#A7A7A7;
 ```
 
 </details>
@@ -215,6 +226,7 @@ flowchart TB
 <summary>Helicomnium · typed relationships</summary>
 
 ```mermaid
+%%{init: {"theme":"base","look":"classic","themeVariables":{"darkMode":true,"background":"#000000","primaryColor":"transparent","secondaryColor":"transparent","tertiaryColor":"transparent","clusterBkg":"transparent","clusterBorder":"#555555","edgeLabelBackground":"#000000"},"themeCSS":"& { background-color:#000000 !important; } .node rect, .node polygon, .node path, .node circle, .cluster rect { fill:transparent !important; filter:none !important; box-shadow:none !important; } .node, .cluster, .edgePath path, .flowchart-link, .edgeLabel, .label { filter:none !important; box-shadow:none !important; } .edgeLabel, .edgeLabel rect, .edgeLabel span { background-color:transparent !important; fill:transparent !important; }"}}%%
 flowchart TB
   N["Noesis"]
   subgraph Coordination["Coordination"]
@@ -237,20 +249,20 @@ flowchart TB
   class C department;
   class K capability;
   class N hub;
-  classDef default fill:#151515,stroke:#B477F2,color:#B477F2,stroke-width:2px;
-  classDef hub fill:#151515,stroke:#FFFFFF,color:#FFFFFF,stroke-width:2px;
-  classDef agent fill:#151515,stroke:#B477F2,color:#B477F2,stroke-width:2px;
-  classDef project fill:#151515,stroke:#B477F2,color:#B477F2,stroke-width:2px;
-  classDef capability fill:#151515,stroke:#B477F2,color:#B477F2,stroke-width:2px;
-  classDef department fill:#151515,stroke:#B477F2,color:#B477F2,stroke-width:2px;
-  classDef tool fill:#151515,stroke:#B477F2,color:#B477F2,stroke-width:2px;
-  classDef process fill:#151515,stroke:#B477F2,color:#B477F2,stroke-width:2px;
-  classDef result fill:#151515,stroke:#B477F2,color:#B477F2,stroke-width:2px;
-  classDef system fill:#151515,stroke:#B477F2,color:#B477F2,stroke-width:2px;
+  classDef default fill:transparent,stroke:#B477F2,color:#B477F2,stroke-width:2px,filter:none;
+  classDef hub fill:transparent,stroke:#FFFFFF,color:#FFFFFF,stroke-width:2px,filter:none;
+  classDef agent fill:transparent,stroke:#B477F2,color:#B477F2,stroke-width:2px,filter:none;
+  classDef project fill:transparent,stroke:#B477F2,color:#B477F2,stroke-width:2px,filter:none;
+  classDef capability fill:transparent,stroke:#B477F2,color:#B477F2,stroke-width:2px,filter:none;
+  classDef department fill:transparent,stroke:#B477F2,color:#B477F2,stroke-width:2px,filter:none;
+  classDef tool fill:transparent,stroke:#B477F2,color:#B477F2,stroke-width:2px,filter:none;
+  classDef process fill:transparent,stroke:#B477F2,color:#B477F2,stroke-width:2px,filter:none;
+  classDef result fill:transparent,stroke:#B477F2,color:#B477F2,stroke-width:2px,filter:none;
+  classDef system fill:transparent,stroke:#B477F2,color:#B477F2,stroke-width:2px,filter:none;
   linkStyle default stroke:#B477F2,stroke-width:2px;
-  style Coordination fill:#151515,stroke:#555555,color:#A7A7A7;
-  style Context fill:#151515,stroke:#555555,color:#A7A7A7;
-  style Outputs fill:#151515,stroke:#555555,color:#A7A7A7;
+  style Coordination fill:transparent,stroke:#555555,color:#A7A7A7;
+  style Context fill:transparent,stroke:#555555,color:#A7A7A7;
+  style Outputs fill:transparent,stroke:#555555,color:#A7A7A7;
 ```
 
 </details>
@@ -259,6 +271,7 @@ flowchart TB
 <summary>Holokrom · typed relationships</summary>
 
 ```mermaid
+%%{init: {"theme":"base","look":"classic","themeVariables":{"darkMode":true,"background":"#000000","primaryColor":"transparent","secondaryColor":"transparent","tertiaryColor":"transparent","clusterBkg":"transparent","clusterBorder":"#555555","edgeLabelBackground":"#000000"},"themeCSS":"& { background-color:#000000 !important; } .node rect, .node polygon, .node path, .node circle, .cluster rect { fill:transparent !important; filter:none !important; box-shadow:none !important; } .node, .cluster, .edgePath path, .flowchart-link, .edgeLabel, .label { filter:none !important; box-shadow:none !important; } .edgeLabel, .edgeLabel rect, .edgeLabel span { background-color:transparent !important; fill:transparent !important; }"}}%%
 flowchart TB
   N["Noesis"]
   subgraph Coordination["Coordination"]
@@ -281,20 +294,20 @@ flowchart TB
   class C department;
   class K capability;
   class N hub;
-  classDef default fill:#151515,stroke:#00CCFF,color:#00CCFF,stroke-width:2px;
-  classDef hub fill:#151515,stroke:#FFFFFF,color:#FFFFFF,stroke-width:2px;
-  classDef agent fill:#151515,stroke:#00CCFF,color:#00CCFF,stroke-width:2px;
-  classDef project fill:#151515,stroke:#00CCFF,color:#00CCFF,stroke-width:2px;
-  classDef capability fill:#151515,stroke:#00CCFF,color:#00CCFF,stroke-width:2px;
-  classDef department fill:#151515,stroke:#00CCFF,color:#00CCFF,stroke-width:2px;
-  classDef tool fill:#151515,stroke:#00CCFF,color:#00CCFF,stroke-width:2px;
-  classDef process fill:#151515,stroke:#00CCFF,color:#00CCFF,stroke-width:2px;
-  classDef result fill:#151515,stroke:#00CCFF,color:#00CCFF,stroke-width:2px;
-  classDef system fill:#151515,stroke:#00CCFF,color:#00CCFF,stroke-width:2px;
+  classDef default fill:transparent,stroke:#00CCFF,color:#00CCFF,stroke-width:2px,filter:none;
+  classDef hub fill:transparent,stroke:#FFFFFF,color:#FFFFFF,stroke-width:2px,filter:none;
+  classDef agent fill:transparent,stroke:#00CCFF,color:#00CCFF,stroke-width:2px,filter:none;
+  classDef project fill:transparent,stroke:#00CCFF,color:#00CCFF,stroke-width:2px,filter:none;
+  classDef capability fill:transparent,stroke:#00CCFF,color:#00CCFF,stroke-width:2px,filter:none;
+  classDef department fill:transparent,stroke:#00CCFF,color:#00CCFF,stroke-width:2px,filter:none;
+  classDef tool fill:transparent,stroke:#00CCFF,color:#00CCFF,stroke-width:2px,filter:none;
+  classDef process fill:transparent,stroke:#00CCFF,color:#00CCFF,stroke-width:2px,filter:none;
+  classDef result fill:transparent,stroke:#00CCFF,color:#00CCFF,stroke-width:2px,filter:none;
+  classDef system fill:transparent,stroke:#00CCFF,color:#00CCFF,stroke-width:2px,filter:none;
   linkStyle default stroke:#00CCFF,stroke-width:2px;
-  style Coordination fill:#151515,stroke:#555555,color:#A7A7A7;
-  style Context fill:#151515,stroke:#555555,color:#A7A7A7;
-  style Outputs fill:#151515,stroke:#555555,color:#A7A7A7;
+  style Coordination fill:transparent,stroke:#555555,color:#A7A7A7;
+  style Context fill:transparent,stroke:#555555,color:#A7A7A7;
+  style Outputs fill:transparent,stroke:#555555,color:#A7A7A7;
 ```
 
 </details>
@@ -303,6 +316,7 @@ flowchart TB
 <summary>Kranialux · typed relationships</summary>
 
 ```mermaid
+%%{init: {"theme":"base","look":"classic","themeVariables":{"darkMode":true,"background":"#000000","primaryColor":"transparent","secondaryColor":"transparent","tertiaryColor":"transparent","clusterBkg":"transparent","clusterBorder":"#555555","edgeLabelBackground":"#000000"},"themeCSS":"& { background-color:#000000 !important; } .node rect, .node polygon, .node path, .node circle, .cluster rect { fill:transparent !important; filter:none !important; box-shadow:none !important; } .node, .cluster, .edgePath path, .flowchart-link, .edgeLabel, .label { filter:none !important; box-shadow:none !important; } .edgeLabel, .edgeLabel rect, .edgeLabel span { background-color:transparent !important; fill:transparent !important; }"}}%%
 flowchart TB
   N["Noesis"]
   subgraph Coordination["Coordination"]
@@ -325,20 +339,20 @@ flowchart TB
   class C department;
   class K capability;
   class N hub;
-  classDef default fill:#151515,stroke:#FF6A00,color:#FF6A00,stroke-width:2px;
-  classDef hub fill:#151515,stroke:#FFFFFF,color:#FFFFFF,stroke-width:2px;
-  classDef agent fill:#151515,stroke:#FF6A00,color:#FF6A00,stroke-width:2px;
-  classDef project fill:#151515,stroke:#FF6A00,color:#FF6A00,stroke-width:2px;
-  classDef capability fill:#151515,stroke:#FF6A00,color:#FF6A00,stroke-width:2px;
-  classDef department fill:#151515,stroke:#FF6A00,color:#FF6A00,stroke-width:2px;
-  classDef tool fill:#151515,stroke:#FF6A00,color:#FF6A00,stroke-width:2px;
-  classDef process fill:#151515,stroke:#FF6A00,color:#FF6A00,stroke-width:2px;
-  classDef result fill:#151515,stroke:#FF6A00,color:#FF6A00,stroke-width:2px;
-  classDef system fill:#151515,stroke:#FF6A00,color:#FF6A00,stroke-width:2px;
+  classDef default fill:transparent,stroke:#FF6A00,color:#FF6A00,stroke-width:2px,filter:none;
+  classDef hub fill:transparent,stroke:#FFFFFF,color:#FFFFFF,stroke-width:2px,filter:none;
+  classDef agent fill:transparent,stroke:#FF6A00,color:#FF6A00,stroke-width:2px,filter:none;
+  classDef project fill:transparent,stroke:#FF6A00,color:#FF6A00,stroke-width:2px,filter:none;
+  classDef capability fill:transparent,stroke:#FF6A00,color:#FF6A00,stroke-width:2px,filter:none;
+  classDef department fill:transparent,stroke:#FF6A00,color:#FF6A00,stroke-width:2px,filter:none;
+  classDef tool fill:transparent,stroke:#FF6A00,color:#FF6A00,stroke-width:2px,filter:none;
+  classDef process fill:transparent,stroke:#FF6A00,color:#FF6A00,stroke-width:2px,filter:none;
+  classDef result fill:transparent,stroke:#FF6A00,color:#FF6A00,stroke-width:2px,filter:none;
+  classDef system fill:transparent,stroke:#FF6A00,color:#FF6A00,stroke-width:2px,filter:none;
   linkStyle default stroke:#FF6A00,stroke-width:2px;
-  style Coordination fill:#151515,stroke:#555555,color:#A7A7A7;
-  style Context fill:#151515,stroke:#555555,color:#A7A7A7;
-  style Outputs fill:#151515,stroke:#555555,color:#A7A7A7;
+  style Coordination fill:transparent,stroke:#555555,color:#A7A7A7;
+  style Context fill:transparent,stroke:#555555,color:#A7A7A7;
+  style Outputs fill:transparent,stroke:#555555,color:#A7A7A7;
 ```
 
 </details>
@@ -347,6 +361,7 @@ flowchart TB
 <summary>NMITY · typed relationships</summary>
 
 ```mermaid
+%%{init: {"theme":"base","look":"classic","themeVariables":{"darkMode":true,"background":"#000000","primaryColor":"transparent","secondaryColor":"transparent","tertiaryColor":"transparent","clusterBkg":"transparent","clusterBorder":"#555555","edgeLabelBackground":"#000000"},"themeCSS":"& { background-color:#000000 !important; } .node rect, .node polygon, .node path, .node circle, .cluster rect { fill:transparent !important; filter:none !important; box-shadow:none !important; } .node, .cluster, .edgePath path, .flowchart-link, .edgeLabel, .label { filter:none !important; box-shadow:none !important; } .edgeLabel, .edgeLabel rect, .edgeLabel span { background-color:transparent !important; fill:transparent !important; }"}}%%
 flowchart TB
   N["Noesis"]
   subgraph Coordination["Coordination"]
@@ -369,20 +384,20 @@ flowchart TB
   class C department;
   class K capability;
   class N hub;
-  classDef default fill:#151515,stroke:#FFCB47,color:#FFCB47,stroke-width:2px;
-  classDef hub fill:#151515,stroke:#FFFFFF,color:#FFFFFF,stroke-width:2px;
-  classDef agent fill:#151515,stroke:#FFCB47,color:#FFCB47,stroke-width:2px;
-  classDef project fill:#151515,stroke:#FFCB47,color:#FFCB47,stroke-width:2px;
-  classDef capability fill:#151515,stroke:#FFCB47,color:#FFCB47,stroke-width:2px;
-  classDef department fill:#151515,stroke:#FFCB47,color:#FFCB47,stroke-width:2px;
-  classDef tool fill:#151515,stroke:#FFCB47,color:#FFCB47,stroke-width:2px;
-  classDef process fill:#151515,stroke:#FFCB47,color:#FFCB47,stroke-width:2px;
-  classDef result fill:#151515,stroke:#FFCB47,color:#FFCB47,stroke-width:2px;
-  classDef system fill:#151515,stroke:#FFCB47,color:#FFCB47,stroke-width:2px;
+  classDef default fill:transparent,stroke:#FFCB47,color:#FFCB47,stroke-width:2px,filter:none;
+  classDef hub fill:transparent,stroke:#FFFFFF,color:#FFFFFF,stroke-width:2px,filter:none;
+  classDef agent fill:transparent,stroke:#FFCB47,color:#FFCB47,stroke-width:2px,filter:none;
+  classDef project fill:transparent,stroke:#FFCB47,color:#FFCB47,stroke-width:2px,filter:none;
+  classDef capability fill:transparent,stroke:#FFCB47,color:#FFCB47,stroke-width:2px,filter:none;
+  classDef department fill:transparent,stroke:#FFCB47,color:#FFCB47,stroke-width:2px,filter:none;
+  classDef tool fill:transparent,stroke:#FFCB47,color:#FFCB47,stroke-width:2px,filter:none;
+  classDef process fill:transparent,stroke:#FFCB47,color:#FFCB47,stroke-width:2px,filter:none;
+  classDef result fill:transparent,stroke:#FFCB47,color:#FFCB47,stroke-width:2px,filter:none;
+  classDef system fill:transparent,stroke:#FFCB47,color:#FFCB47,stroke-width:2px,filter:none;
   linkStyle default stroke:#FFCB47,stroke-width:2px;
-  style Coordination fill:#151515,stroke:#555555,color:#A7A7A7;
-  style Context fill:#151515,stroke:#555555,color:#A7A7A7;
-  style Outputs fill:#151515,stroke:#555555,color:#A7A7A7;
+  style Coordination fill:transparent,stroke:#555555,color:#A7A7A7;
+  style Context fill:transparent,stroke:#555555,color:#A7A7A7;
+  style Outputs fill:transparent,stroke:#555555,color:#A7A7A7;
 ```
 
 </details>
@@ -391,6 +406,7 @@ flowchart TB
 <summary>Spinekraft · typed relationships</summary>
 
 ```mermaid
+%%{init: {"theme":"base","look":"classic","themeVariables":{"darkMode":true,"background":"#000000","primaryColor":"transparent","secondaryColor":"transparent","tertiaryColor":"transparent","clusterBkg":"transparent","clusterBorder":"#555555","edgeLabelBackground":"#000000"},"themeCSS":"& { background-color:#000000 !important; } .node rect, .node polygon, .node path, .node circle, .cluster rect { fill:transparent !important; filter:none !important; box-shadow:none !important; } .node, .cluster, .edgePath path, .flowchart-link, .edgeLabel, .label { filter:none !important; box-shadow:none !important; } .edgeLabel, .edgeLabel rect, .edgeLabel span { background-color:transparent !important; fill:transparent !important; }"}}%%
 flowchart TB
   N["Noesis"]
   subgraph Coordination["Coordination"]
@@ -413,20 +429,20 @@ flowchart TB
   class C department;
   class K capability;
   class N hub;
-  classDef default fill:#151515,stroke:#00FECC,color:#00FECC,stroke-width:2px;
-  classDef hub fill:#151515,stroke:#FFFFFF,color:#FFFFFF,stroke-width:2px;
-  classDef agent fill:#151515,stroke:#00FECC,color:#00FECC,stroke-width:2px;
-  classDef project fill:#151515,stroke:#00FECC,color:#00FECC,stroke-width:2px;
-  classDef capability fill:#151515,stroke:#00FECC,color:#00FECC,stroke-width:2px;
-  classDef department fill:#151515,stroke:#00FECC,color:#00FECC,stroke-width:2px;
-  classDef tool fill:#151515,stroke:#00FECC,color:#00FECC,stroke-width:2px;
-  classDef process fill:#151515,stroke:#00FECC,color:#00FECC,stroke-width:2px;
-  classDef result fill:#151515,stroke:#00FECC,color:#00FECC,stroke-width:2px;
-  classDef system fill:#151515,stroke:#00FECC,color:#00FECC,stroke-width:2px;
+  classDef default fill:transparent,stroke:#00FECC,color:#00FECC,stroke-width:2px,filter:none;
+  classDef hub fill:transparent,stroke:#FFFFFF,color:#FFFFFF,stroke-width:2px,filter:none;
+  classDef agent fill:transparent,stroke:#00FECC,color:#00FECC,stroke-width:2px,filter:none;
+  classDef project fill:transparent,stroke:#00FECC,color:#00FECC,stroke-width:2px,filter:none;
+  classDef capability fill:transparent,stroke:#00FECC,color:#00FECC,stroke-width:2px,filter:none;
+  classDef department fill:transparent,stroke:#00FECC,color:#00FECC,stroke-width:2px,filter:none;
+  classDef tool fill:transparent,stroke:#00FECC,color:#00FECC,stroke-width:2px,filter:none;
+  classDef process fill:transparent,stroke:#00FECC,color:#00FECC,stroke-width:2px,filter:none;
+  classDef result fill:transparent,stroke:#00FECC,color:#00FECC,stroke-width:2px,filter:none;
+  classDef system fill:transparent,stroke:#00FECC,color:#00FECC,stroke-width:2px,filter:none;
   linkStyle default stroke:#00FECC,stroke-width:2px;
-  style Coordination fill:#151515,stroke:#555555,color:#A7A7A7;
-  style Context fill:#151515,stroke:#555555,color:#A7A7A7;
-  style Outputs fill:#151515,stroke:#555555,color:#A7A7A7;
+  style Coordination fill:transparent,stroke:#555555,color:#A7A7A7;
+  style Context fill:transparent,stroke:#555555,color:#A7A7A7;
+  style Outputs fill:transparent,stroke:#555555,color:#A7A7A7;
 ```
 
 </details>
@@ -435,6 +451,7 @@ flowchart TB
 <summary>Tornveil · typed relationships</summary>
 
 ```mermaid
+%%{init: {"theme":"base","look":"classic","themeVariables":{"darkMode":true,"background":"#000000","primaryColor":"transparent","secondaryColor":"transparent","tertiaryColor":"transparent","clusterBkg":"transparent","clusterBorder":"#555555","edgeLabelBackground":"#000000"},"themeCSS":"& { background-color:#000000 !important; } .node rect, .node polygon, .node path, .node circle, .cluster rect { fill:transparent !important; filter:none !important; box-shadow:none !important; } .node, .cluster, .edgePath path, .flowchart-link, .edgeLabel, .label { filter:none !important; box-shadow:none !important; } .edgeLabel, .edgeLabel rect, .edgeLabel span { background-color:transparent !important; fill:transparent !important; }"}}%%
 flowchart TB
   N["Noesis"]
   subgraph Coordination["Coordination"]
@@ -457,20 +474,20 @@ flowchart TB
   class C department;
   class K capability;
   class N hub;
-  classDef default fill:#151515,stroke:#C1FF29,color:#C1FF29,stroke-width:2px;
-  classDef hub fill:#151515,stroke:#FFFFFF,color:#FFFFFF,stroke-width:2px;
-  classDef agent fill:#151515,stroke:#C1FF29,color:#C1FF29,stroke-width:2px;
-  classDef project fill:#151515,stroke:#C1FF29,color:#C1FF29,stroke-width:2px;
-  classDef capability fill:#151515,stroke:#C1FF29,color:#C1FF29,stroke-width:2px;
-  classDef department fill:#151515,stroke:#C1FF29,color:#C1FF29,stroke-width:2px;
-  classDef tool fill:#151515,stroke:#C1FF29,color:#C1FF29,stroke-width:2px;
-  classDef process fill:#151515,stroke:#C1FF29,color:#C1FF29,stroke-width:2px;
-  classDef result fill:#151515,stroke:#C1FF29,color:#C1FF29,stroke-width:2px;
-  classDef system fill:#151515,stroke:#C1FF29,color:#C1FF29,stroke-width:2px;
+  classDef default fill:transparent,stroke:#C1FF29,color:#C1FF29,stroke-width:2px,filter:none;
+  classDef hub fill:transparent,stroke:#FFFFFF,color:#FFFFFF,stroke-width:2px,filter:none;
+  classDef agent fill:transparent,stroke:#C1FF29,color:#C1FF29,stroke-width:2px,filter:none;
+  classDef project fill:transparent,stroke:#C1FF29,color:#C1FF29,stroke-width:2px,filter:none;
+  classDef capability fill:transparent,stroke:#C1FF29,color:#C1FF29,stroke-width:2px,filter:none;
+  classDef department fill:transparent,stroke:#C1FF29,color:#C1FF29,stroke-width:2px,filter:none;
+  classDef tool fill:transparent,stroke:#C1FF29,color:#C1FF29,stroke-width:2px,filter:none;
+  classDef process fill:transparent,stroke:#C1FF29,color:#C1FF29,stroke-width:2px,filter:none;
+  classDef result fill:transparent,stroke:#C1FF29,color:#C1FF29,stroke-width:2px,filter:none;
+  classDef system fill:transparent,stroke:#C1FF29,color:#C1FF29,stroke-width:2px,filter:none;
   linkStyle default stroke:#C1FF29,stroke-width:2px;
-  style Coordination fill:#151515,stroke:#555555,color:#A7A7A7;
-  style Context fill:#151515,stroke:#555555,color:#A7A7A7;
-  style Outputs fill:#151515,stroke:#555555,color:#A7A7A7;
+  style Coordination fill:transparent,stroke:#555555,color:#A7A7A7;
+  style Context fill:transparent,stroke:#555555,color:#A7A7A7;
+  style Outputs fill:transparent,stroke:#555555,color:#A7A7A7;
 ```
 
 </details>
@@ -480,6 +497,7 @@ flowchart TB
 This is a separate operational view. The planner reads the routing registry and configuration; it does not execute the plan. A request can require clarification or be blocked.
 
 ```mermaid
+%%{init: {"theme":"base","look":"classic","themeVariables":{"darkMode":true,"background":"#000000","primaryColor":"transparent","secondaryColor":"transparent","tertiaryColor":"transparent","clusterBkg":"transparent","clusterBorder":"#555555","edgeLabelBackground":"#000000"},"themeCSS":"& { background-color:#000000 !important; } .node rect, .node polygon, .node path, .node circle, .cluster rect { fill:transparent !important; filter:none !important; box-shadow:none !important; } .node, .cluster, .edgePath path, .flowchart-link, .edgeLabel, .label { filter:none !important; box-shadow:none !important; } .edgeLabel, .edgeLabel rect, .edgeLabel span { background-color:transparent !important; fill:transparent !important; }"}}%%
 flowchart TB
   subgraph Context["Inputs and read-only context"]
     S["TaskSpec"]
@@ -509,21 +527,21 @@ flowchart TB
   class R,Q system;
   class T,V tool;
   class P,RP process;
-  classDef default fill:#151515,stroke:#A7A7A7,color:#A7A7A7,stroke-width:2px;
-  classDef hub fill:#151515,stroke:#FFFFFF,color:#FFFFFF,stroke-width:2px;
-  classDef agent fill:#151515,stroke:#00CCFF,color:#00CCFF,stroke-width:2px;
-  classDef project fill:#151515,stroke:#B477F2,color:#B477F2,stroke-width:2px;
-  classDef capability fill:#151515,stroke:#C1FF29,color:#C1FF29,stroke-width:2px;
-  classDef department fill:#151515,stroke:#00FECC,color:#00FECC,stroke-width:2px;
-  classDef tool fill:#151515,stroke:#00CCFF,color:#00CCFF,stroke-width:2px;
-  classDef process fill:#151515,stroke:#B477F2,color:#B477F2,stroke-width:2px;
-  classDef result fill:#151515,stroke:#C1FF29,color:#C1FF29,stroke-width:2px;
-  classDef system fill:#151515,stroke:#00FECC,color:#00FECC,stroke-width:2px;
+  classDef default fill:transparent,stroke:#A7A7A7,color:#A7A7A7,stroke-width:2px,filter:none;
+  classDef hub fill:transparent,stroke:#FFFFFF,color:#FFFFFF,stroke-width:2px,filter:none;
+  classDef agent fill:transparent,stroke:#00CCFF,color:#00CCFF,stroke-width:2px,filter:none;
+  classDef project fill:transparent,stroke:#B477F2,color:#B477F2,stroke-width:2px,filter:none;
+  classDef capability fill:transparent,stroke:#C1FF29,color:#C1FF29,stroke-width:2px,filter:none;
+  classDef department fill:transparent,stroke:#00FECC,color:#00FECC,stroke-width:2px,filter:none;
+  classDef tool fill:transparent,stroke:#00CCFF,color:#00CCFF,stroke-width:2px,filter:none;
+  classDef process fill:transparent,stroke:#B477F2,color:#B477F2,stroke-width:2px,filter:none;
+  classDef result fill:transparent,stroke:#C1FF29,color:#C1FF29,stroke-width:2px,filter:none;
+  classDef system fill:transparent,stroke:#00FECC,color:#00FECC,stroke-width:2px,filter:none;
   linkStyle default stroke:#A7A7A7,stroke-width:2px;
   linkStyle 6 stroke:#FFFFFF,stroke-width:3px;
-  style Context fill:#151515,stroke:#555555,color:#A7A7A7;
-  style Processing fill:#151515,stroke:#555555,color:#A7A7A7;
-  style Outputs fill:#151515,stroke:#555555,color:#A7A7A7;
+  style Context fill:transparent,stroke:#555555,color:#A7A7A7;
+  style Processing fill:transparent,stroke:#555555,color:#A7A7A7;
+  style Outputs fill:transparent,stroke:#555555,color:#A7A7A7;
 ```
 
 ## MCP execution and outputs
@@ -531,6 +549,7 @@ flowchart TB
 Execution revalidates the plan. Resource arbitration applies when required. Job state and evidence can be read separately; an artifact exists only when a permitted adapter actually produces it.
 
 ```mermaid
+%%{init: {"theme":"base","look":"classic","themeVariables":{"darkMode":true,"background":"#000000","primaryColor":"transparent","secondaryColor":"transparent","tertiaryColor":"transparent","clusterBkg":"transparent","clusterBorder":"#555555","edgeLabelBackground":"#000000"},"themeCSS":"& { background-color:#000000 !important; } .node rect, .node polygon, .node path, .node circle, .cluster rect { fill:transparent !important; filter:none !important; box-shadow:none !important; } .node, .cluster, .edgePath path, .flowchart-link, .edgeLabel, .label { filter:none !important; box-shadow:none !important; } .edgeLabel, .edgeLabel rect, .edgeLabel span { background-color:transparent !important; fill:transparent !important; }"}}%%
 flowchart TB
   subgraph Context["Execution request"]
     P["TaskPlan or registered plan ID"]
@@ -564,26 +583,26 @@ flowchart TB
   class P,B,F,E result;
   class T,S,R tool;
   class J,V,G,A,W process;
-  classDef default fill:#151515,stroke:#A7A7A7,color:#A7A7A7,stroke-width:2px;
-  classDef hub fill:#151515,stroke:#FFFFFF,color:#FFFFFF,stroke-width:2px;
-  classDef agent fill:#151515,stroke:#00CCFF,color:#00CCFF,stroke-width:2px;
-  classDef project fill:#151515,stroke:#B477F2,color:#B477F2,stroke-width:2px;
-  classDef capability fill:#151515,stroke:#C1FF29,color:#C1FF29,stroke-width:2px;
-  classDef department fill:#151515,stroke:#00FECC,color:#00FECC,stroke-width:2px;
-  classDef tool fill:#151515,stroke:#00CCFF,color:#00CCFF,stroke-width:2px;
-  classDef process fill:#151515,stroke:#B477F2,color:#B477F2,stroke-width:2px;
-  classDef result fill:#151515,stroke:#C1FF29,color:#C1FF29,stroke-width:2px;
-  classDef system fill:#151515,stroke:#00FECC,color:#00FECC,stroke-width:2px;
+  classDef default fill:transparent,stroke:#A7A7A7,color:#A7A7A7,stroke-width:2px,filter:none;
+  classDef hub fill:transparent,stroke:#FFFFFF,color:#FFFFFF,stroke-width:2px,filter:none;
+  classDef agent fill:transparent,stroke:#00CCFF,color:#00CCFF,stroke-width:2px,filter:none;
+  classDef project fill:transparent,stroke:#B477F2,color:#B477F2,stroke-width:2px,filter:none;
+  classDef capability fill:transparent,stroke:#C1FF29,color:#C1FF29,stroke-width:2px,filter:none;
+  classDef department fill:transparent,stroke:#00FECC,color:#00FECC,stroke-width:2px,filter:none;
+  classDef tool fill:transparent,stroke:#00CCFF,color:#00CCFF,stroke-width:2px,filter:none;
+  classDef process fill:transparent,stroke:#B477F2,color:#B477F2,stroke-width:2px,filter:none;
+  classDef result fill:transparent,stroke:#C1FF29,color:#C1FF29,stroke-width:2px,filter:none;
+  classDef system fill:transparent,stroke:#00FECC,color:#00FECC,stroke-width:2px,filter:none;
   linkStyle default stroke:#A7A7A7,stroke-width:2px;
   linkStyle 0 stroke:#FFFFFF,stroke-width:3px;
-  style Context fill:#151515,stroke:#555555,color:#A7A7A7;
-  style Processing fill:#151515,stroke:#555555,color:#A7A7A7;
-  style Outputs fill:#151515,stroke:#555555,color:#A7A7A7;
+  style Context fill:transparent,stroke:#555555,color:#A7A7A7;
+  style Processing fill:transparent,stroke:#555555,color:#A7A7A7;
+  style Outputs fill:transparent,stroke:#555555,color:#A7A7A7;
 ```
 
 ## Reading the colors
 
-Nodes use a neutral near-black surface. Colored outlines and labels carry the identity; arrows retain their direction and relationship labels. Each project uses its own accent. White is reserved for the central hub or an exceptional critical invocation, not a ninth project color.
+Nodes have transparent interiors on a black canvas, with no shadows or glow. Colored outlines and labels carry the identity; arrows retain their direction and relationship labels. Each project uses its own accent. White is reserved for the central hub or an exceptional critical invocation, not a ninth project color.
 
 The Vantablack accents are amber `#FFCB47`, cyan `#00CCFF`, lime `#C1FF29`, crimson `#FF2666`, violet `#B477F2` and turquoise `#00FECC`. Cyclamen `#FF00A8` and orange `#FF6A00` extend the project set. Neutral gray denotes shared or unclassified elements.
 
