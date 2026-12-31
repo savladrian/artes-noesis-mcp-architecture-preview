@@ -9,8 +9,9 @@ This documentation describes a public projection of the ecosystem's typed relati
 The overview shows the documented delegation and project relationships, grouped by project. Direct governance, department membership and declared capabilities are shown in each expanded project scope below. These are structural relationships, not an execution sequence or proof of runtime readiness.
 
 ```mermaid
-%%{init: {"theme":"base","look":"classic","themeVariables":{"darkMode":true,"background":"#000000","primaryColor":"transparent","secondaryColor":"transparent","tertiaryColor":"transparent","clusterBkg":"transparent","clusterBorder":"#555555","edgeLabelBackground":"#000000"},"themeCSS":"& { background-color:#000000 !important; } .node rect, .node polygon, .node path, .node circle, .cluster rect { fill:transparent !important; filter:none !important; box-shadow:none !important; } .node, .cluster, .edgePath path, .flowchart-link, .edgeLabel, .label { filter:none !important; box-shadow:none !important; } .edgeLabel, .edgeLabel rect, .edgeLabel span { background-color:transparent !important; fill:transparent !important; }"}}%%
+%%{init: {"theme":"base","look":"classic","themeVariables":{"darkMode":true,"background":"#000000","primaryColor":"transparent","secondaryColor":"transparent","tertiaryColor":"transparent","clusterBkg":"transparent","clusterBorder":"#555555","edgeLabelBackground":"#000000"},"themeCSS":"& { background-color:#000000 !important; } .node rect, .node polygon, .node path, .node circle { fill:transparent !important; filter:none !important; box-shadow:none !important; } .node, .cluster, .edgePath path, .flowchart-link, .edgeLabel, .label { filter:none !important; box-shadow:none !important; } .edgeLabel, .edgeLabel rect, .edgeLabel span { background-color:transparent !important; fill:transparent !important; }"}}%%
 flowchart LR
+  subgraph BlackCanvas[" "]
   N["Noesis"]
   subgraph B0["Black Temple · project scope"]
     D0["Black Temple Designer"]
@@ -102,6 +103,8 @@ flowchart LR
   style B5 fill:transparent,stroke:#00CCFF,color:#00CCFF,stroke-width:1px,filter:none;
   style B6 fill:transparent,stroke:#FF6A00,color:#FF6A00,stroke-width:1px,filter:none;
   style B7 fill:transparent,stroke:#FF00A8,color:#FF00A8,stroke-width:1px,filter:none;
+  end
+  style BlackCanvas fill:#000000,stroke:#000000,filter:none;
 ```
 
 [Open the interactive topology](https://savladrian.github.io/artes-noesis-mcp-architecture-preview/) · [Static overview](architecture.svg)
@@ -136,8 +139,9 @@ For execution, `execute_task` passes the plan or its registered ID to the job ma
 <summary>ALTAPARTE · typed relationships</summary>
 
 ```mermaid
-%%{init: {"theme":"base","look":"classic","themeVariables":{"darkMode":true,"background":"#000000","primaryColor":"transparent","secondaryColor":"transparent","tertiaryColor":"transparent","clusterBkg":"transparent","clusterBorder":"#555555","edgeLabelBackground":"#000000"},"themeCSS":"& { background-color:#000000 !important; } .node rect, .node polygon, .node path, .node circle, .cluster rect { fill:transparent !important; filter:none !important; box-shadow:none !important; } .node, .cluster, .edgePath path, .flowchart-link, .edgeLabel, .label { filter:none !important; box-shadow:none !important; } .edgeLabel, .edgeLabel rect, .edgeLabel span { background-color:transparent !important; fill:transparent !important; }"}}%%
+%%{init: {"theme":"base","look":"classic","themeVariables":{"darkMode":true,"background":"#000000","primaryColor":"transparent","secondaryColor":"transparent","tertiaryColor":"transparent","clusterBkg":"transparent","clusterBorder":"#555555","edgeLabelBackground":"#000000"},"themeCSS":"& { background-color:#000000 !important; } .node rect, .node polygon, .node path, .node circle { fill:transparent !important; filter:none !important; box-shadow:none !important; } .node, .cluster, .edgePath path, .flowchart-link, .edgeLabel, .label { filter:none !important; box-shadow:none !important; } .edgeLabel, .edgeLabel rect, .edgeLabel span { background-color:transparent !important; fill:transparent !important; }"}}%%
 flowchart TB
+  subgraph BlackCanvas[" "]
   N["Noesis"]
   subgraph Coordination["Coordination"]
     D["ALTAPARTE Designer"]
@@ -173,6 +177,8 @@ flowchart TB
   style Coordination fill:transparent,stroke:#555555,color:#A7A7A7;
   style Context fill:transparent,stroke:#555555,color:#A7A7A7;
   style Outputs fill:transparent,stroke:#555555,color:#A7A7A7;
+  end
+  style BlackCanvas fill:#000000,stroke:#000000,filter:none;
 ```
 
 </details>
@@ -181,8 +187,9 @@ flowchart TB
 <summary>Black Temple · typed relationships</summary>
 
 ```mermaid
-%%{init: {"theme":"base","look":"classic","themeVariables":{"darkMode":true,"background":"#000000","primaryColor":"transparent","secondaryColor":"transparent","tertiaryColor":"transparent","clusterBkg":"transparent","clusterBorder":"#555555","edgeLabelBackground":"#000000"},"themeCSS":"& { background-color:#000000 !important; } .node rect, .node polygon, .node path, .node circle, .cluster rect { fill:transparent !important; filter:none !important; box-shadow:none !important; } .node, .cluster, .edgePath path, .flowchart-link, .edgeLabel, .label { filter:none !important; box-shadow:none !important; } .edgeLabel, .edgeLabel rect, .edgeLabel span { background-color:transparent !important; fill:transparent !important; }"}}%%
+%%{init: {"theme":"base","look":"classic","themeVariables":{"darkMode":true,"background":"#000000","primaryColor":"transparent","secondaryColor":"transparent","tertiaryColor":"transparent","clusterBkg":"transparent","clusterBorder":"#555555","edgeLabelBackground":"#000000"},"themeCSS":"& { background-color:#000000 !important; } .node rect, .node polygon, .node path, .node circle { fill:transparent !important; filter:none !important; box-shadow:none !important; } .node, .cluster, .edgePath path, .flowchart-link, .edgeLabel, .label { filter:none !important; box-shadow:none !important; } .edgeLabel, .edgeLabel rect, .edgeLabel span { background-color:transparent !important; fill:transparent !important; }"}}%%
 flowchart TB
+  subgraph BlackCanvas[" "]
   N["Noesis"]
   subgraph Coordination["Coordination"]
     D["Black Temple Designer"]
@@ -218,6 +225,8 @@ flowchart TB
   style Coordination fill:transparent,stroke:#555555,color:#A7A7A7;
   style Context fill:transparent,stroke:#555555,color:#A7A7A7;
   style Outputs fill:transparent,stroke:#555555,color:#A7A7A7;
+  end
+  style BlackCanvas fill:#000000,stroke:#000000,filter:none;
 ```
 
 </details>
@@ -226,8 +235,9 @@ flowchart TB
 <summary>Helicomnium · typed relationships</summary>
 
 ```mermaid
-%%{init: {"theme":"base","look":"classic","themeVariables":{"darkMode":true,"background":"#000000","primaryColor":"transparent","secondaryColor":"transparent","tertiaryColor":"transparent","clusterBkg":"transparent","clusterBorder":"#555555","edgeLabelBackground":"#000000"},"themeCSS":"& { background-color:#000000 !important; } .node rect, .node polygon, .node path, .node circle, .cluster rect { fill:transparent !important; filter:none !important; box-shadow:none !important; } .node, .cluster, .edgePath path, .flowchart-link, .edgeLabel, .label { filter:none !important; box-shadow:none !important; } .edgeLabel, .edgeLabel rect, .edgeLabel span { background-color:transparent !important; fill:transparent !important; }"}}%%
+%%{init: {"theme":"base","look":"classic","themeVariables":{"darkMode":true,"background":"#000000","primaryColor":"transparent","secondaryColor":"transparent","tertiaryColor":"transparent","clusterBkg":"transparent","clusterBorder":"#555555","edgeLabelBackground":"#000000"},"themeCSS":"& { background-color:#000000 !important; } .node rect, .node polygon, .node path, .node circle { fill:transparent !important; filter:none !important; box-shadow:none !important; } .node, .cluster, .edgePath path, .flowchart-link, .edgeLabel, .label { filter:none !important; box-shadow:none !important; } .edgeLabel, .edgeLabel rect, .edgeLabel span { background-color:transparent !important; fill:transparent !important; }"}}%%
 flowchart TB
+  subgraph BlackCanvas[" "]
   N["Noesis"]
   subgraph Coordination["Coordination"]
     D["Helicomnium Designer"]
@@ -263,6 +273,8 @@ flowchart TB
   style Coordination fill:transparent,stroke:#555555,color:#A7A7A7;
   style Context fill:transparent,stroke:#555555,color:#A7A7A7;
   style Outputs fill:transparent,stroke:#555555,color:#A7A7A7;
+  end
+  style BlackCanvas fill:#000000,stroke:#000000,filter:none;
 ```
 
 </details>
@@ -271,8 +283,9 @@ flowchart TB
 <summary>Holokrom · typed relationships</summary>
 
 ```mermaid
-%%{init: {"theme":"base","look":"classic","themeVariables":{"darkMode":true,"background":"#000000","primaryColor":"transparent","secondaryColor":"transparent","tertiaryColor":"transparent","clusterBkg":"transparent","clusterBorder":"#555555","edgeLabelBackground":"#000000"},"themeCSS":"& { background-color:#000000 !important; } .node rect, .node polygon, .node path, .node circle, .cluster rect { fill:transparent !important; filter:none !important; box-shadow:none !important; } .node, .cluster, .edgePath path, .flowchart-link, .edgeLabel, .label { filter:none !important; box-shadow:none !important; } .edgeLabel, .edgeLabel rect, .edgeLabel span { background-color:transparent !important; fill:transparent !important; }"}}%%
+%%{init: {"theme":"base","look":"classic","themeVariables":{"darkMode":true,"background":"#000000","primaryColor":"transparent","secondaryColor":"transparent","tertiaryColor":"transparent","clusterBkg":"transparent","clusterBorder":"#555555","edgeLabelBackground":"#000000"},"themeCSS":"& { background-color:#000000 !important; } .node rect, .node polygon, .node path, .node circle { fill:transparent !important; filter:none !important; box-shadow:none !important; } .node, .cluster, .edgePath path, .flowchart-link, .edgeLabel, .label { filter:none !important; box-shadow:none !important; } .edgeLabel, .edgeLabel rect, .edgeLabel span { background-color:transparent !important; fill:transparent !important; }"}}%%
 flowchart TB
+  subgraph BlackCanvas[" "]
   N["Noesis"]
   subgraph Coordination["Coordination"]
     D["Holokrom Designer"]
@@ -308,6 +321,8 @@ flowchart TB
   style Coordination fill:transparent,stroke:#555555,color:#A7A7A7;
   style Context fill:transparent,stroke:#555555,color:#A7A7A7;
   style Outputs fill:transparent,stroke:#555555,color:#A7A7A7;
+  end
+  style BlackCanvas fill:#000000,stroke:#000000,filter:none;
 ```
 
 </details>
@@ -316,8 +331,9 @@ flowchart TB
 <summary>Kranialux · typed relationships</summary>
 
 ```mermaid
-%%{init: {"theme":"base","look":"classic","themeVariables":{"darkMode":true,"background":"#000000","primaryColor":"transparent","secondaryColor":"transparent","tertiaryColor":"transparent","clusterBkg":"transparent","clusterBorder":"#555555","edgeLabelBackground":"#000000"},"themeCSS":"& { background-color:#000000 !important; } .node rect, .node polygon, .node path, .node circle, .cluster rect { fill:transparent !important; filter:none !important; box-shadow:none !important; } .node, .cluster, .edgePath path, .flowchart-link, .edgeLabel, .label { filter:none !important; box-shadow:none !important; } .edgeLabel, .edgeLabel rect, .edgeLabel span { background-color:transparent !important; fill:transparent !important; }"}}%%
+%%{init: {"theme":"base","look":"classic","themeVariables":{"darkMode":true,"background":"#000000","primaryColor":"transparent","secondaryColor":"transparent","tertiaryColor":"transparent","clusterBkg":"transparent","clusterBorder":"#555555","edgeLabelBackground":"#000000"},"themeCSS":"& { background-color:#000000 !important; } .node rect, .node polygon, .node path, .node circle { fill:transparent !important; filter:none !important; box-shadow:none !important; } .node, .cluster, .edgePath path, .flowchart-link, .edgeLabel, .label { filter:none !important; box-shadow:none !important; } .edgeLabel, .edgeLabel rect, .edgeLabel span { background-color:transparent !important; fill:transparent !important; }"}}%%
 flowchart TB
+  subgraph BlackCanvas[" "]
   N["Noesis"]
   subgraph Coordination["Coordination"]
     D["Kranialux Designer"]
@@ -353,6 +369,8 @@ flowchart TB
   style Coordination fill:transparent,stroke:#555555,color:#A7A7A7;
   style Context fill:transparent,stroke:#555555,color:#A7A7A7;
   style Outputs fill:transparent,stroke:#555555,color:#A7A7A7;
+  end
+  style BlackCanvas fill:#000000,stroke:#000000,filter:none;
 ```
 
 </details>
@@ -361,8 +379,9 @@ flowchart TB
 <summary>NMITY · typed relationships</summary>
 
 ```mermaid
-%%{init: {"theme":"base","look":"classic","themeVariables":{"darkMode":true,"background":"#000000","primaryColor":"transparent","secondaryColor":"transparent","tertiaryColor":"transparent","clusterBkg":"transparent","clusterBorder":"#555555","edgeLabelBackground":"#000000"},"themeCSS":"& { background-color:#000000 !important; } .node rect, .node polygon, .node path, .node circle, .cluster rect { fill:transparent !important; filter:none !important; box-shadow:none !important; } .node, .cluster, .edgePath path, .flowchart-link, .edgeLabel, .label { filter:none !important; box-shadow:none !important; } .edgeLabel, .edgeLabel rect, .edgeLabel span { background-color:transparent !important; fill:transparent !important; }"}}%%
+%%{init: {"theme":"base","look":"classic","themeVariables":{"darkMode":true,"background":"#000000","primaryColor":"transparent","secondaryColor":"transparent","tertiaryColor":"transparent","clusterBkg":"transparent","clusterBorder":"#555555","edgeLabelBackground":"#000000"},"themeCSS":"& { background-color:#000000 !important; } .node rect, .node polygon, .node path, .node circle { fill:transparent !important; filter:none !important; box-shadow:none !important; } .node, .cluster, .edgePath path, .flowchart-link, .edgeLabel, .label { filter:none !important; box-shadow:none !important; } .edgeLabel, .edgeLabel rect, .edgeLabel span { background-color:transparent !important; fill:transparent !important; }"}}%%
 flowchart TB
+  subgraph BlackCanvas[" "]
   N["Noesis"]
   subgraph Coordination["Coordination"]
     D["NMITY Designer"]
@@ -398,6 +417,8 @@ flowchart TB
   style Coordination fill:transparent,stroke:#555555,color:#A7A7A7;
   style Context fill:transparent,stroke:#555555,color:#A7A7A7;
   style Outputs fill:transparent,stroke:#555555,color:#A7A7A7;
+  end
+  style BlackCanvas fill:#000000,stroke:#000000,filter:none;
 ```
 
 </details>
@@ -406,8 +427,9 @@ flowchart TB
 <summary>Spinekraft · typed relationships</summary>
 
 ```mermaid
-%%{init: {"theme":"base","look":"classic","themeVariables":{"darkMode":true,"background":"#000000","primaryColor":"transparent","secondaryColor":"transparent","tertiaryColor":"transparent","clusterBkg":"transparent","clusterBorder":"#555555","edgeLabelBackground":"#000000"},"themeCSS":"& { background-color:#000000 !important; } .node rect, .node polygon, .node path, .node circle, .cluster rect { fill:transparent !important; filter:none !important; box-shadow:none !important; } .node, .cluster, .edgePath path, .flowchart-link, .edgeLabel, .label { filter:none !important; box-shadow:none !important; } .edgeLabel, .edgeLabel rect, .edgeLabel span { background-color:transparent !important; fill:transparent !important; }"}}%%
+%%{init: {"theme":"base","look":"classic","themeVariables":{"darkMode":true,"background":"#000000","primaryColor":"transparent","secondaryColor":"transparent","tertiaryColor":"transparent","clusterBkg":"transparent","clusterBorder":"#555555","edgeLabelBackground":"#000000"},"themeCSS":"& { background-color:#000000 !important; } .node rect, .node polygon, .node path, .node circle { fill:transparent !important; filter:none !important; box-shadow:none !important; } .node, .cluster, .edgePath path, .flowchart-link, .edgeLabel, .label { filter:none !important; box-shadow:none !important; } .edgeLabel, .edgeLabel rect, .edgeLabel span { background-color:transparent !important; fill:transparent !important; }"}}%%
 flowchart TB
+  subgraph BlackCanvas[" "]
   N["Noesis"]
   subgraph Coordination["Coordination"]
     D["Spinekraft Designer"]
@@ -443,6 +465,8 @@ flowchart TB
   style Coordination fill:transparent,stroke:#555555,color:#A7A7A7;
   style Context fill:transparent,stroke:#555555,color:#A7A7A7;
   style Outputs fill:transparent,stroke:#555555,color:#A7A7A7;
+  end
+  style BlackCanvas fill:#000000,stroke:#000000,filter:none;
 ```
 
 </details>
@@ -451,8 +475,9 @@ flowchart TB
 <summary>Tornveil · typed relationships</summary>
 
 ```mermaid
-%%{init: {"theme":"base","look":"classic","themeVariables":{"darkMode":true,"background":"#000000","primaryColor":"transparent","secondaryColor":"transparent","tertiaryColor":"transparent","clusterBkg":"transparent","clusterBorder":"#555555","edgeLabelBackground":"#000000"},"themeCSS":"& { background-color:#000000 !important; } .node rect, .node polygon, .node path, .node circle, .cluster rect { fill:transparent !important; filter:none !important; box-shadow:none !important; } .node, .cluster, .edgePath path, .flowchart-link, .edgeLabel, .label { filter:none !important; box-shadow:none !important; } .edgeLabel, .edgeLabel rect, .edgeLabel span { background-color:transparent !important; fill:transparent !important; }"}}%%
+%%{init: {"theme":"base","look":"classic","themeVariables":{"darkMode":true,"background":"#000000","primaryColor":"transparent","secondaryColor":"transparent","tertiaryColor":"transparent","clusterBkg":"transparent","clusterBorder":"#555555","edgeLabelBackground":"#000000"},"themeCSS":"& { background-color:#000000 !important; } .node rect, .node polygon, .node path, .node circle { fill:transparent !important; filter:none !important; box-shadow:none !important; } .node, .cluster, .edgePath path, .flowchart-link, .edgeLabel, .label { filter:none !important; box-shadow:none !important; } .edgeLabel, .edgeLabel rect, .edgeLabel span { background-color:transparent !important; fill:transparent !important; }"}}%%
 flowchart TB
+  subgraph BlackCanvas[" "]
   N["Noesis"]
   subgraph Coordination["Coordination"]
     D["Tornveil Designer"]
@@ -488,6 +513,8 @@ flowchart TB
   style Coordination fill:transparent,stroke:#555555,color:#A7A7A7;
   style Context fill:transparent,stroke:#555555,color:#A7A7A7;
   style Outputs fill:transparent,stroke:#555555,color:#A7A7A7;
+  end
+  style BlackCanvas fill:#000000,stroke:#000000,filter:none;
 ```
 
 </details>
@@ -497,8 +524,9 @@ flowchart TB
 This is a separate operational view. The planner reads the routing registry and configuration; it does not execute the plan. A request can require clarification or be blocked.
 
 ```mermaid
-%%{init: {"theme":"base","look":"classic","themeVariables":{"darkMode":true,"background":"#000000","primaryColor":"transparent","secondaryColor":"transparent","tertiaryColor":"transparent","clusterBkg":"transparent","clusterBorder":"#555555","edgeLabelBackground":"#000000"},"themeCSS":"& { background-color:#000000 !important; } .node rect, .node polygon, .node path, .node circle, .cluster rect { fill:transparent !important; filter:none !important; box-shadow:none !important; } .node, .cluster, .edgePath path, .flowchart-link, .edgeLabel, .label { filter:none !important; box-shadow:none !important; } .edgeLabel, .edgeLabel rect, .edgeLabel span { background-color:transparent !important; fill:transparent !important; }"}}%%
+%%{init: {"theme":"base","look":"classic","themeVariables":{"darkMode":true,"background":"#000000","primaryColor":"transparent","secondaryColor":"transparent","tertiaryColor":"transparent","clusterBkg":"transparent","clusterBorder":"#555555","edgeLabelBackground":"#000000"},"themeCSS":"& { background-color:#000000 !important; } .node rect, .node polygon, .node path, .node circle { fill:transparent !important; filter:none !important; box-shadow:none !important; } .node, .cluster, .edgePath path, .flowchart-link, .edgeLabel, .label { filter:none !important; box-shadow:none !important; } .edgeLabel, .edgeLabel rect, .edgeLabel span { background-color:transparent !important; fill:transparent !important; }"}}%%
 flowchart TB
+  subgraph BlackCanvas[" "]
   subgraph Context["Inputs and read-only context"]
     S["TaskSpec"]
     R["RoutingGraphRegistry"]
@@ -542,6 +570,8 @@ flowchart TB
   style Context fill:transparent,stroke:#555555,color:#A7A7A7;
   style Processing fill:transparent,stroke:#555555,color:#A7A7A7;
   style Outputs fill:transparent,stroke:#555555,color:#A7A7A7;
+  end
+  style BlackCanvas fill:#000000,stroke:#000000,filter:none;
 ```
 
 ## MCP execution and outputs
@@ -549,8 +579,9 @@ flowchart TB
 Execution revalidates the plan. Resource arbitration applies when required. Job state and evidence can be read separately; an artifact exists only when a permitted adapter actually produces it.
 
 ```mermaid
-%%{init: {"theme":"base","look":"classic","themeVariables":{"darkMode":true,"background":"#000000","primaryColor":"transparent","secondaryColor":"transparent","tertiaryColor":"transparent","clusterBkg":"transparent","clusterBorder":"#555555","edgeLabelBackground":"#000000"},"themeCSS":"& { background-color:#000000 !important; } .node rect, .node polygon, .node path, .node circle, .cluster rect { fill:transparent !important; filter:none !important; box-shadow:none !important; } .node, .cluster, .edgePath path, .flowchart-link, .edgeLabel, .label { filter:none !important; box-shadow:none !important; } .edgeLabel, .edgeLabel rect, .edgeLabel span { background-color:transparent !important; fill:transparent !important; }"}}%%
+%%{init: {"theme":"base","look":"classic","themeVariables":{"darkMode":true,"background":"#000000","primaryColor":"transparent","secondaryColor":"transparent","tertiaryColor":"transparent","clusterBkg":"transparent","clusterBorder":"#555555","edgeLabelBackground":"#000000"},"themeCSS":"& { background-color:#000000 !important; } .node rect, .node polygon, .node path, .node circle { fill:transparent !important; filter:none !important; box-shadow:none !important; } .node, .cluster, .edgePath path, .flowchart-link, .edgeLabel, .label { filter:none !important; box-shadow:none !important; } .edgeLabel, .edgeLabel rect, .edgeLabel span { background-color:transparent !important; fill:transparent !important; }"}}%%
 flowchart TB
+  subgraph BlackCanvas[" "]
   subgraph Context["Execution request"]
     P["TaskPlan or registered plan ID"]
   end
@@ -598,6 +629,8 @@ flowchart TB
   style Context fill:transparent,stroke:#555555,color:#A7A7A7;
   style Processing fill:transparent,stroke:#555555,color:#A7A7A7;
   style Outputs fill:transparent,stroke:#555555,color:#A7A7A7;
+  end
+  style BlackCanvas fill:#000000,stroke:#000000,filter:none;
 ```
 
 ## Reading the colors
